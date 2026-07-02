@@ -1,0 +1,1209 @@
+{
+    "quiz": {
+        "title": "Diwali - Quiz",
+        "description": "One-line description of the quiz",
+        "timePerQuestion": 30,
+        "questions": [
+            {
+                "id": 1,
+                "question": "What is the primary symbolic meaning of lighting lamps during Diwali?",
+                "options": {
+                    "A": "Celebrating the harvest season",
+                    "B": "Welcoming the rainy season",
+                    "C": "The victory of light over darkness and good over evil",
+                    "D": "Marking the beginning of a new school year"
+                },
+                "correctAnswer": "C",
+                "explanation": "Lighting lamps symbolizes the triumph of light over darkness, knowledge over ignorance, and good over evil. The other options are not the central symbolic meaning of the festival."
+            },
+            {
+                "id": 2,
+                "question": "Which type of oil lamp is traditionally lit during Diwali?",
+                "options": {
+                    "A": "Diya",
+                    "B": "Lantern",
+                    "C": "Torch",
+                    "D": "Candle stand"
+                },
+                "correctAnswer": "A",
+                "explanation": "A diya is a small clay oil lamp traditionally used during Diwali. Lanterns and candles may also be used today, but the diya is the traditional symbol."
+            },
+            {
+                "id": 3,
+                "question": "Why do many families clean and decorate their homes before Diwali?",
+                "options": {
+                    "A": "To prepare for the monsoon",
+                    "B": "To welcome prosperity and create a positive environment",
+                    "C": "To celebrate a harvest festival",
+                    "D": "To reduce electricity usage"
+                },
+                "correctAnswer": "B",
+                "explanation": "Cleaning and decorating homes symbolizes inviting prosperity, positivity, and good fortune. The other options are unrelated to the main purpose."
+            },
+            {
+                "id": 4,
+                "question": "Which goddess is especially worshipped by many Hindus during Diwali?",
+                "options": {
+                    "A": "Goddess Saraswati",
+                    "B": "Goddess Durga",
+                    "C": "Goddess Parvati",
+                    "D": "Goddess Lakshmi"
+                },
+                "correctAnswer": "D",
+                "explanation": "Goddess Lakshmi, associated with wealth, prosperity, and well-being, is widely worshipped during Diwali. The other goddesses have different primary associations."
+            },
+            {
+                "id": 5,
+                "question": "What is the main purpose of creating rangoli designs during Diwali?",
+                "options": {
+                    "A": "To measure the size of a house",
+                    "B": "To decorate entrances and welcome guests with auspicious symbols",
+                    "C": "To identify family members",
+                    "D": "To store grains"
+                },
+                "correctAnswer": "B",
+                "explanation": "Rangoli designs beautify homes and symbolize welcome, joy, and good fortune. They are decorative rather than functional."
+            },
+            {
+                "id": 6,
+                "question": "Diwali is best described as which type of celebration?",
+                "options": {
+                    "A": "A festival celebrating light, hope, and renewal",
+                    "B": "A military commemoration",
+                    "C": "A sports competition",
+                    "D": "A political ceremony"
+                },
+                "correctAnswer": "A",
+                "explanation": "Diwali celebrates hope, renewal, prosperity, and the victory of good over evil. It is not associated with military, sports, or political events."
+            },
+            {
+                "id": 7,
+                "question": "Why is sharing sweets an important Diwali tradition?",
+                "options": {
+                    "A": "It marks the end of winter",
+                    "B": "It symbolizes sharing happiness, goodwill, and celebration",
+                    "C": "It replaces the evening meal",
+                    "D": "It is required by law"
+                },
+                "correctAnswer": "B",
+                "explanation": "Exchanging sweets represents goodwill, affection, and the joy of celebrating together. The other options are incorrect."
+            },
+            {
+                "id": 8,
+                "question": "Which epic is commonly associated with Lord Rama's return to Ayodhya during Diwali?",
+                "options": {
+                    "A": "Mahabharata",
+                    "B": "Bhagavad Gita",
+                    "C": "Ramayana",
+                    "D": "Arthashastra"
+                },
+                "correctAnswer": "C",
+                "explanation": "According to tradition, Diwali commemorates Lord Rama's return to Ayodhya as narrated in the Ramayana. The other works have different themes."
+            },
+            {
+                "id": 9,
+                "question": "Why do many businesses begin new accounting books during Diwali?",
+                "options": {
+                    "A": "Because government regulations require it",
+                    "B": "To celebrate the end of the financial year everywhere",
+                    "C": "To symbolize a fresh and prosperous beginning",
+                    "D": "To avoid paying taxes"
+                },
+                "correctAnswer": "C",
+                "explanation": "Many businesses view Diwali as an auspicious time for new beginnings and start new account books. The other options are inaccurate."
+            },
+            {
+                "id": 10,
+                "question": "Which practice best reflects the underlying values celebrated during Diwali?",
+                "options": {
+                    "A": "Keeping celebrations private and avoiding community interaction",
+                    "B": "Sharing kindness, generosity, and gratitude with others",
+                    "C": "Avoiding all decorations",
+                    "D": "Competing to spend the most money"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali emphasizes generosity, gratitude, family, community, and compassion. Excessive spending or isolation does not capture the festival's core values."
+            },
+            {
+                "id": 11,
+                "question": "Why are rows of diyas often placed at the entrances of homes during Diwali?",
+                "options": {
+                    "A": "To increase indoor temperature",
+                    "B": "To symbolize welcoming prosperity and positive energy",
+                    "C": "To mark property boundaries",
+                    "D": "To keep insects away"
+                },
+                "correctAnswer": "B",
+                "explanation": "Rows of diyas symbolize inviting prosperity, positivity, and the triumph of light over darkness. While lamps may incidentally provide light, their primary purpose is symbolic."
+            },
+            {
+                "id": 12,
+                "question": "Which quality is most closely associated with the spirit of Diwali?",
+                "options": {
+                    "A": "Greed",
+                    "B": "Competition",
+                    "C": "Forgiveness and goodwill",
+                    "D": "Isolation"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali encourages forgiveness, kindness, gratitude, and goodwill toward others. The other choices contradict the festival's values."
+            },
+            {
+                "id": 13,
+                "question": "Many people wear new clothes during Diwali primarily because they represent:",
+                "options": {
+                    "A": "Military tradition",
+                    "B": "A fresh beginning and celebration",
+                    "C": "School uniforms",
+                    "D": "Professional requirements"
+                },
+                "correctAnswer": "B",
+                "explanation": "New clothes symbolize renewal, celebration, and a fresh start during the festival. The other options are unrelated."
+            },
+            {
+                "id": 14,
+                "question": "Which activity helps strengthen family and community bonds during Diwali?",
+                "options": {
+                    "A": "Avoiding visitors",
+                    "B": "Closing homes for the day",
+                    "C": "Exchanging gifts and visiting loved ones",
+                    "D": "Working overtime"
+                },
+                "correctAnswer": "C",
+                "explanation": "Visiting family and friends and exchanging gifts reinforce relationships and celebrate togetherness, an important aspect of Diwali."
+            },
+            {
+                "id": 15,
+                "question": "What does the light of a diya commonly represent in a philosophical sense?",
+                "options": {
+                    "A": "Knowledge overcoming ignorance",
+                    "B": "Changing weather",
+                    "C": "Economic growth only",
+                    "D": "Agricultural success"
+                },
+                "correctAnswer": "A",
+                "explanation": "Beyond physical light, the diya symbolizes wisdom, knowledge, and inner enlightenment overcoming ignorance and negativity."
+            },
+            {
+                "id": 16,
+                "question": "Which statement best explains why Diwali is celebrated by diverse communities in different ways?",
+                "options": {
+                    "A": "Every region follows exactly the same traditions",
+                    "B": "The festival has cultural and religious significance interpreted through different regional traditions",
+                    "C": "There are official global rules for celebrating Diwali",
+                    "D": "Only one story is recognized everywhere"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali has different historical, cultural, and religious associations across regions and communities, leading to varied but meaningful celebrations."
+            },
+            {
+                "id": 17,
+                "question": "Which of the following is a common decorative element created using colored powders or flower petals?",
+                "options": {
+                    "A": "Mandala wheel",
+                    "B": "Totem",
+                    "C": "Rangoli",
+                    "D": "Mural"
+                },
+                "correctAnswer": "C",
+                "explanation": "Rangoli is a traditional decorative design made with colored powders, flowers, or rice, especially during festivals like Diwali."
+            },
+            {
+                "id": 18,
+                "question": "Why is gratitude an important theme during Diwali?",
+                "options": {
+                    "A": "It encourages appreciation for family, health, and prosperity",
+                    "B": "It replaces religious observances",
+                    "C": "It discourages helping others",
+                    "D": "It focuses only on financial success"
+                },
+                "correctAnswer": "A",
+                "explanation": "Diwali encourages people to express gratitude for blessings, relationships, and opportunities, rather than focusing only on material wealth."
+            },
+            {
+                "id": 19,
+                "question": "Which practice can make modern Diwali celebrations more environmentally responsible?",
+                "options": {
+                    "A": "Using louder fireworks",
+                    "B": "Leaving decorative lights on continuously",
+                    "C": "Choosing eco-friendly decorations and limiting pollution",
+                    "D": "Burning extra materials after celebrations"
+                },
+                "correctAnswer": "C",
+                "explanation": "Eco-friendly decorations, energy-efficient lighting, and reducing pollution help celebrate Diwali while protecting the environment."
+            },
+            {
+                "id": 20,
+                "question": "What broader life lesson does the festival of Diwali encourage?",
+                "options": {
+                    "A": "Material success is more important than character",
+                    "B": "Only traditions matter",
+                    "C": "Knowledge, goodness, and hope can overcome challenges",
+                    "D": "Celebrations should be competitive"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali teaches that goodness, wisdom, hope, and perseverance ultimately triumph over ignorance, negativity, and adversity, making it a festival with enduring universal values."
+            },
+            {
+                "id": 21,
+                "question": "Diwali is celebrated over several days rather than a single day. What does this most clearly reflect?",
+                "options": {
+                    "A": "Different aspects of the festival are honored through distinct traditions",
+                    "B": "The festival has no planned sequence",
+                    "C": "Only businesses celebrate after the first day",
+                    "D": "Each day belongs to a different country"
+                },
+                "correctAnswer": "A",
+                "explanation": "Diwali consists of multiple days, each with its own significance and customs. This allows different themes such as preparation, worship, celebration, and family gatherings to be observed."
+            },
+            {
+                "id": 22,
+                "question": "Why are homes often illuminated with both diyas and electric lights during Diwali?",
+                "options": {
+                    "A": "To compete with neighboring homes",
+                    "B": "To symbolize hope and joy while decorating homes beautifully",
+                    "C": "To increase electricity consumption",
+                    "D": "To mark house numbers"
+                },
+                "correctAnswer": "B",
+                "explanation": "Lights symbolize hope, positivity, and the victory of good over evil while creating a festive atmosphere. Competition or excessive electricity use is not the purpose."
+            },
+            {
+                "id": 23,
+                "question": "Which action best demonstrates the spirit of generosity encouraged during Diwali?",
+                "options": {
+                    "A": "Keeping all gifts for yourself",
+                    "B": "Avoiding social gatherings",
+                    "C": "Donating to those in need and sharing with others",
+                    "D": "Decorating only your own room"
+                },
+                "correctAnswer": "C",
+                "explanation": "Helping others through donations and sharing reflects Diwali's emphasis on kindness, compassion, and generosity."
+            },
+            {
+                "id": 24,
+                "question": "Which of the following best explains why Diwali is sometimes called the 'Festival of Lights'?",
+                "options": {
+                    "A": "It is celebrated only at night",
+                    "B": "Lighting lamps is its most recognizable symbol of hope and goodness",
+                    "C": "It occurs during the longest day of the year",
+                    "D": "It celebrates the invention of electricity"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali is known as the Festival of Lights because lamps and lights symbolize the victory of light, wisdom, and goodness over darkness and ignorance."
+            },
+            {
+                "id": 25,
+                "question": "Which festival value can also be applied in everyday life?",
+                "options": {
+                    "A": "Ignoring community members",
+                    "B": "Seeking wisdom and treating others with kindness",
+                    "C": "Avoiding all celebrations",
+                    "D": "Competing over decorations"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali promotes kindness, wisdom, gratitude, and compassion—values that are meaningful throughout the year."
+            },
+            {
+                "id": 26,
+                "question": "In many traditions, why are prayers offered during Diwali?",
+                "options": {
+                    "A": "To express gratitude and seek blessings for prosperity and well-being",
+                    "B": "To determine the weather forecast",
+                    "C": "To begin a sporting event",
+                    "D": "To announce public holidays"
+                },
+                "correctAnswer": "A",
+                "explanation": "Prayers during Diwali are an expression of gratitude and a way of seeking blessings for peace, prosperity, and happiness."
+            },
+            {
+                "id": 27,
+                "question": "Which statement best describes Diwali's message about challenges in life?",
+                "options": {
+                    "A": "Challenges can only be solved by wealth",
+                    "B": "Difficulties should always be avoided",
+                    "C": "Hope, wisdom, and goodness can help overcome difficulties",
+                    "D": "Success depends only on luck"
+                },
+                "correctAnswer": "C",
+                "explanation": "A central lesson of Diwali is that hope, knowledge, and righteous actions help people overcome life's challenges."
+            },
+            {
+                "id": 28,
+                "question": "Why do many families prepare special festive meals during Diwali?",
+                "options": {
+                    "A": "To celebrate togetherness and hospitality",
+                    "B": "Because regular food is unavailable",
+                    "C": "To reduce family interactions",
+                    "D": "To replace religious customs"
+                },
+                "correctAnswer": "A",
+                "explanation": "Preparing festive meals brings families and guests together, reinforcing the values of hospitality, sharing, and celebration."
+            },
+            {
+                "id": 29,
+                "question": "Which of the following best represents a responsible way to celebrate Diwali?",
+                "options": {
+                    "A": "Creating unnecessary waste",
+                    "B": "Using sustainable decorations and respecting neighbors",
+                    "C": "Playing loud music throughout the night",
+                    "D": "Leaving lamps unattended"
+                },
+                "correctAnswer": "B",
+                "explanation": "Responsible celebrations include using eco-friendly materials, minimizing pollution, practicing fire safety, and respecting others."
+            },
+            {
+                "id": 30,
+                "question": "What makes Diwali meaningful beyond its decorations and festivities?",
+                "options": {
+                    "A": "Its emphasis on ethical values, gratitude, and hope",
+                    "B": "Its focus on expensive gifts",
+                    "C": "Its requirement for large public events",
+                    "D": "Its connection only to commercial activities"
+                },
+                "correctAnswer": "A",
+                "explanation": "While decorations and celebrations are important, Diwali's deeper significance lies in its message of goodness, gratitude, compassion, hope, and spiritual renewal."
+            },
+            {
+                "id": 31,
+                "question": "Which aspect of Diwali most strongly encourages personal self-improvement?",
+                "options": {
+                    "A": "Reflecting on one's actions and choosing positive values",
+                    "B": "Buying the most expensive decorations",
+                    "C": "Avoiding all social interactions",
+                    "D": "Competing with neighbors"
+                },
+                "correctAnswer": "A",
+                "explanation": "Diwali encourages self-reflection, ethical living, and personal growth. The other options focus on competition or isolation rather than self-improvement."
+            },
+            {
+                "id": 32,
+                "question": "Why do many people exchange gifts during Diwali?",
+                "options": {
+                    "A": "It is legally required",
+                    "B": "To demonstrate generosity, appreciation, and strengthen relationships",
+                    "C": "To replace religious observances",
+                    "D": "To compete over expensive presents"
+                },
+                "correctAnswer": "B",
+                "explanation": "Gift-giving symbolizes affection, gratitude, and goodwill. It is intended to strengthen relationships rather than encourage competition."
+            },
+            {
+                "id": 33,
+                "question": "What does the contrast between light and darkness during Diwali primarily symbolize?",
+                "options": {
+                    "A": "Summer and winter",
+                    "B": "Day and night",
+                    "C": "Knowledge overcoming ignorance and goodness overcoming evil",
+                    "D": "Cities and villages"
+                },
+                "correctAnswer": "C",
+                "explanation": "The symbolism of light defeating darkness represents wisdom, truth, and goodness overcoming ignorance and evil."
+            },
+            {
+                "id": 34,
+                "question": "Which behavior best reflects the inclusive spirit of Diwali?",
+                "options": {
+                    "A": "Welcoming guests with warmth and respect",
+                    "B": "Excluding neighbors from celebrations",
+                    "C": "Keeping all festivities secret",
+                    "D": "Celebrating only for personal benefit"
+                },
+                "correctAnswer": "A",
+                "explanation": "Hospitality and inclusiveness are important values during Diwali, encouraging communities to celebrate together."
+            },
+            {
+                "id": 35,
+                "question": "What is one reason Diwali remains significant across generations?",
+                "options": {
+                    "A": "Its values remain relevant regardless of time",
+                    "B": "Its customs never change in any region",
+                    "C": "It is celebrated exactly the same way everywhere",
+                    "D": "Only older generations participate"
+                },
+                "correctAnswer": "A",
+                "explanation": "The festival's messages of hope, kindness, gratitude, and renewal continue to be meaningful across generations."
+            },
+            {
+                "id": 36,
+                "question": "Which action best supports an environmentally conscious Diwali celebration?",
+                "options": {
+                    "A": "Using single-use plastic decorations",
+                    "B": "Burning unnecessary materials",
+                    "C": "Choosing reusable decorations and minimizing waste",
+                    "D": "Leaving lights on continuously for several days"
+                },
+                "correctAnswer": "C",
+                "explanation": "Reusable decorations, reduced waste, and responsible energy use help celebrate Diwali sustainably."
+            },
+            {
+                "id": 37,
+                "question": "Why is family participation an important part of Diwali?",
+                "options": {
+                    "A": "It helps preserve traditions while strengthening relationships",
+                    "B": "It is required by law",
+                    "C": "It replaces community celebrations",
+                    "D": "It eliminates the need for religious observances"
+                },
+                "correctAnswer": "A",
+                "explanation": "Celebrating together allows traditions and values to be passed between generations while reinforcing family bonds."
+            },
+            {
+                "id": 38,
+                "question": "Which statement best describes the role of traditions during Diwali?",
+                "options": {
+                    "A": "They exist only for entertainment",
+                    "B": "They connect people with cultural values and shared heritage",
+                    "C": "They prevent communities from changing",
+                    "D": "They are identical throughout the world"
+                },
+                "correctAnswer": "B",
+                "explanation": "Traditions help preserve cultural heritage and communicate important values while allowing for regional diversity."
+            },
+            {
+                "id": 39,
+                "question": "What lesson does the tradition of lighting many small diyas together illustrate?",
+                "options": {
+                    "A": "Only large lamps are meaningful",
+                    "B": "Brightness depends only on wealth",
+                    "C": "Small positive actions can collectively create a great impact",
+                    "D": "Every home must have identical decorations"
+                },
+                "correctAnswer": "C",
+                "explanation": "Many small lamps shining together symbolize how individual acts of goodness and kindness can collectively make a significant difference."
+            },
+            {
+                "id": 40,
+                "question": "Which summary best captures the overall purpose of Diwali?",
+                "options": {
+                    "A": "A celebration focused only on decorations",
+                    "B": "A festival that promotes hope, goodness, gratitude, prosperity, and togetherness",
+                    "C": "A competition between communities",
+                    "D": "A historical event remembered without any modern relevance"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali is a celebration of hope, the triumph of good over evil, gratitude, prosperity, family, and community. Decorations are meaningful symbols, but the festival's values are its true foundation."
+            },
+            {
+                "id": 41,
+                "question": "Which day of the traditional Diwali festival is commonly associated with the main Lakshmi Puja?",
+                "options": {
+                    "A": "First day",
+                    "B": "Second day",
+                    "C": "Third day",
+                    "D": "Fifth day"
+                },
+                "correctAnswer": "C",
+                "explanation": "The third day is generally considered the main day of Diwali and is widely observed with Lakshmi Puja. The other days have their own distinct significance."
+            },
+            {
+                "id": 42,
+                "question": "Why do many people consider Diwali a festival of renewal?",
+                "options": {
+                    "A": "It encourages fresh beginnings in personal and professional life",
+                    "B": "It marks the beginning of every calendar year worldwide",
+                    "C": "It requires people to move to new homes",
+                    "D": "It celebrates only agricultural renewal"
+                },
+                "correctAnswer": "A",
+                "explanation": "Diwali symbolizes renewal through new beginnings, positive thinking, and spiritual growth. It is not tied to the global calendar or relocation."
+            },
+            {
+                "id": 43,
+                "question": "Which value is reflected when families gather to celebrate Diwali together?",
+                "options": {
+                    "A": "Competition",
+                    "B": "Togetherness and mutual support",
+                    "C": "Isolation",
+                    "D": "Individual achievement only"
+                },
+                "correctAnswer": "B",
+                "explanation": "Family gatherings reinforce togetherness, love, and mutual support, which are central themes of Diwali."
+            },
+            {
+                "id": 44,
+                "question": "What is the purpose of offering prayers during Lakshmi Puja?",
+                "options": {
+                    "A": "To seek blessings for prosperity, wisdom, and well-being",
+                    "B": "To predict future events",
+                    "C": "To begin a business contract",
+                    "D": "To announce community festivals"
+                },
+                "correctAnswer": "A",
+                "explanation": "Lakshmi Puja is performed to express gratitude and seek blessings for prosperity, peace, and happiness rather than predicting the future."
+            },
+            {
+                "id": 45,
+                "question": "Which statement best explains why Diwali is celebrated in several countries?",
+                "options": {
+                    "A": "It is legally required worldwide",
+                    "B": "Its cultural and religious significance has spread through diverse communities",
+                    "C": "Every country celebrates it for the same historical reason",
+                    "D": "It replaced local festivals everywhere"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali is celebrated globally because of the widespread presence of Indian communities and its cultural and religious importance."
+            },
+            {
+                "id": 46,
+                "question": "Why is moderation encouraged when using fireworks during Diwali?",
+                "options": {
+                    "A": "To reduce noise, pollution, and safety risks",
+                    "B": "Because fireworks are never allowed",
+                    "C": "To reduce the number of guests",
+                    "D": "To shorten the festival"
+                },
+                "correctAnswer": "A",
+                "explanation": "Responsible celebrations balance enjoyment with environmental protection, public safety, and consideration for others."
+            },
+            {
+                "id": 47,
+                "question": "Which of the following best represents the concept of prosperity celebrated during Diwali?",
+                "options": {
+                    "A": "Only financial wealth",
+                    "B": "Good health, happiness, wisdom, and well-being along with prosperity",
+                    "C": "Owning expensive decorations",
+                    "D": "Winning competitions"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali views prosperity broadly, including health, happiness, wisdom, harmonious relationships, and material well-being."
+            },
+            {
+                "id": 48,
+                "question": "What lesson can children learn by participating in Diwali traditions?",
+                "options": {
+                    "A": "The importance of gratitude, respect, and sharing",
+                    "B": "That celebrations are only about gifts",
+                    "C": "That traditions should never change",
+                    "D": "That decorations are more important than values"
+                },
+                "correctAnswer": "A",
+                "explanation": "Participating in traditions helps children understand values such as gratitude, generosity, respect, and cultural heritage."
+            },
+            {
+                "id": 49,
+                "question": "Which practice best demonstrates hospitality during Diwali?",
+                "options": {
+                    "A": "Ignoring visitors",
+                    "B": "Keeping celebrations private",
+                    "C": "Welcoming guests with warmth, food, and sweets",
+                    "D": "Cancelling family gatherings"
+                },
+                "correctAnswer": "C",
+                "explanation": "Offering sweets, food, and a warm welcome reflects the festival's emphasis on hospitality and community."
+            },
+            {
+                "id": 50,
+                "question": "Which statement best summarizes the enduring message of Diwali?",
+                "options": {
+                    "A": "Success comes only through material wealth",
+                    "B": "Hope, goodness, wisdom, and compassion should guide everyday life",
+                    "C": "Festivals are mainly about entertainment",
+                    "D": "Traditions should never evolve"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali's enduring message is that hope, wisdom, compassion, gratitude, and ethical living lead to a meaningful and fulfilling life."
+            },
+            {
+                "id": 51,
+                "question": "What is the significance of Diwali in relation to the lunar calendar?",
+                "options": {
+                    "A": "It always falls on the same Gregorian date",
+                    "B": "It is based on a fixed solar cycle",
+                    "C": "It is observed on the new moon night of the Hindu month of Kartika",
+                    "D": "It occurs every 10 years"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali is celebrated on the Amavasya (new moon night) of Kartika month in the Hindu lunar calendar, not on a fixed Gregorian date."
+            },
+            {
+                "id": 52,
+                "question": "Why are oil lamps preferred traditionally over modern lighting in Diwali rituals?",
+                "options": {
+                    "A": "They are cheaper only",
+                    "B": "They are required by law",
+                    "C": "They carry cultural and symbolic meaning tied to purity and enlightenment",
+                    "D": "They produce brighter light than electric bulbs"
+                },
+                "correctAnswer": "C",
+                "explanation": "Oil lamps (diyas) hold deep symbolic meaning representing purity, knowledge, and spiritual illumination."
+            },
+            {
+                "id": 53,
+                "question": "What does the act of cleaning the home before Diwali symbolize in a philosophical sense?",
+                "options": {
+                    "A": "Only physical hygiene",
+                    "B": "Removing ignorance and negativity to welcome positivity",
+                    "C": "Preparing for construction work",
+                    "D": "Following government rules"
+                },
+                "correctAnswer": "B",
+                "explanation": "Cleaning symbolizes inner purification—removing negativity and making space for positivity, prosperity, and good energy."
+            },
+            {
+                "id": 54,
+                "question": "Which element of Diwali most strongly promotes community bonding?",
+                "options": {
+                    "A": "Individual shopping",
+                    "B": "Private celebrations only",
+                    "C": "Shared celebrations, visits, and exchange of sweets",
+                    "D": "Avoiding neighbors"
+                },
+                "correctAnswer": "C",
+                "explanation": "Community bonding is strengthened through shared celebrations, visiting relatives, and exchanging sweets and gifts."
+            },
+            {
+                "id": 55,
+                "question": "What is the deeper meaning behind lighting fireworks during Diwali?",
+                "options": {
+                    "A": "To create noise pollution",
+                    "B": "To symbolize joy and celebration of victory of good over evil",
+                    "C": "To scare animals",
+                    "D": "To mark time passage"
+                },
+                "correctAnswer": "B",
+                "explanation": "Fireworks represent joy, celebration, and symbolic triumph of light and goodness, though modern awareness encourages moderation."
+            },
+            {
+                "id": 56,
+                "question": "Why is Diwali considered a time for introspection in many traditions?",
+                "options": {
+                    "A": "It is the end of the financial year only",
+                    "B": "It encourages reflection on actions and moral growth",
+                    "C": "It is a time for exams",
+                    "D": "It focuses only on entertainment"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali encourages self-reflection, ethical improvement, and personal growth alongside celebration."
+            },
+            {
+                "id": 57,
+                "question": "Which practice best reflects balance between tradition and modern sustainability during Diwali?",
+                "options": {
+                    "A": "Using plastic decorations for convenience",
+                    "B": "Mixing traditional diyas with energy-efficient lighting and eco-friendly materials",
+                    "C": "Avoiding all celebrations",
+                    "D": "Increasing firecracker use"
+                },
+                "correctAnswer": "B",
+                "explanation": "A balanced approach respects tradition while using sustainable practices like eco-friendly materials and energy-efficient lighting."
+            },
+            {
+                "id": 58,
+                "question": "What does the story of Lord Rama's return to Ayodhya primarily represent in Diwali traditions?",
+                "options": {
+                    "A": "Economic prosperity only",
+                    "B": "Victory of good over evil and return of righteousness",
+                    "C": "A historical war strategy",
+                    "D": "Agricultural reform"
+                },
+                "correctAnswer": "B",
+                "explanation": "The return of Lord Rama symbolizes the victory of righteousness (dharma) over evil and is central to Diwali traditions."
+            },
+            {
+                "id": 59,
+                "question": "Which value is reinforced when people share food during Diwali celebrations?",
+                "options": {
+                    "A": "Competition",
+                    "B": "Selfishness",
+                    "C": "Generosity and unity",
+                    "D": "Isolation"
+                },
+                "correctAnswer": "C",
+                "explanation": "Sharing food reflects generosity, unity, and communal harmony, which are key aspects of Diwali."
+            },
+            {
+                "id": 60,
+                "question": "Why is Diwali often described as a festival of inner light?",
+                "options": {
+                    "A": "Because it only involves physical lamps",
+                    "B": "Because it emphasizes external decoration",
+                    "C": "Because it symbolizes awakening of wisdom and inner goodness",
+                    "D": "Because it occurs at night"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali represents not just external light but inner enlightenment, wisdom, and moral clarity."
+            },
+            {
+                "id": 61,
+                "question": "Which aspect of Diwali best reflects its role in strengthening social harmony?",
+                "options": {
+                    "A": "Avoiding public gatherings",
+                    "B": "Focusing only on personal rituals",
+                    "C": "Bringing communities together through shared celebrations",
+                    "D": "Limiting interaction to family members only"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali promotes social harmony by encouraging community gatherings, shared celebrations, and mutual goodwill among people."
+            },
+            {
+                "id": 62,
+                "question": "Why is the concept of 'light over darkness' used in Diwali symbolism?",
+                "options": {
+                    "A": "To describe weather changes",
+                    "B": "To represent knowledge, hope, and righteousness overcoming ignorance and negativity",
+                    "C": "To explain electricity usage",
+                    "D": "To mark seasonal changes"
+                },
+                "correctAnswer": "B",
+                "explanation": "The metaphor of light over darkness symbolizes knowledge, hope, and goodness overcoming ignorance and evil."
+            },
+            {
+                "id": 63,
+                "question": "What is one reason Diwali food traditions vary across regions?",
+                "options": {
+                    "A": "There are strict global rules for Diwali food",
+                    "B": "Different regions have diverse cultural cuisines and customs",
+                    "C": "Food is not part of Diwali in most places",
+                    "D": "Only sweets are allowed everywhere"
+                },
+                "correctAnswer": "B",
+                "explanation": "India’s cultural diversity leads to regional variations in Diwali food traditions while maintaining the theme of celebration."
+            },
+            {
+                "id": 64,
+                "question": "What does the act of giving charity during Diwali emphasize?",
+                "options": {
+                    "A": "Accumulating wealth",
+                    "B": "Social status",
+                    "C": "Compassion and helping those in need",
+                    "D": "Avoiding responsibility"
+                },
+                "correctAnswer": "C",
+                "explanation": "Charity during Diwali reflects compassion, generosity, and a sense of social responsibility."
+            },
+            {
+                "id": 65,
+                "question": "Which statement best describes the role of music and celebration in Diwali?",
+                "options": {
+                    "A": "They are mandatory rituals",
+                    "B": "They enhance joy and communal participation",
+                    "C": "They replace religious practices",
+                    "D": "They are discouraged in all traditions"
+                },
+                "correctAnswer": "B",
+                "explanation": "Music and celebration enhance the festive atmosphere and encourage participation and joy among communities."
+            },
+            {
+                "id": 66,
+                "question": "Why is Diwali considered meaningful beyond religious boundaries?",
+                "options": {
+                    "A": "It is only a cultural festival in one country",
+                    "B": "Its values of hope, light, and kindness are universal",
+                    "C": "It has no symbolic meaning",
+                    "D": "It is only about entertainment"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali’s themes of hope, goodness, and light are universal values that resonate beyond specific religious traditions."
+            },
+            {
+                "id": 67,
+                "question": "What does decorating homes during Diwali primarily symbolize?",
+                "options": {
+                    "A": "Wealth display only",
+                    "B": "Welcoming positivity, joy, and prosperity",
+                    "C": "Competing with neighbors",
+                    "D": "Following legal requirements"
+                },
+                "correctAnswer": "B",
+                "explanation": "Decoration symbolizes inviting positive energy, joy, and prosperity into the home."
+            },
+            {
+                "id": 68,
+                "question": "How does Diwali encourage ethical reflection?",
+                "options": {
+                    "A": "By focusing only on material success",
+                    "B": "By encouraging people to evaluate their actions and improve behavior",
+                    "C": "By avoiding discussions about morality",
+                    "D": "By promoting competition"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali encourages introspection and ethical self-improvement, aligning actions with values like kindness and honesty."
+            },
+            {
+                "id": 69,
+                "question": "Which practice best shows respect for others during Diwali?",
+                "options": {
+                    "A": "Ignoring neighbors' comfort",
+                    "B": "Using loud fireworks late at night without concern",
+                    "C": "Being mindful of noise, cleanliness, and inclusivity",
+                    "D": "Avoiding all interaction"
+                },
+                "correctAnswer": "C",
+                "explanation": "Respectful celebration includes being considerate of noise, environment, and inclusivity toward others."
+            },
+            {
+                "id": 70,
+                "question": "What is the broader philosophical message of Diwali?",
+                "options": {
+                    "A": "Only tradition matters",
+                    "B": "Material wealth is the ultimate goal",
+                    "C": "Goodness, truth, and hope ultimately prevail",
+                    "D": "Festivals are only for entertainment"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali conveys that truth, goodness, and hope ultimately triumph over ignorance and negativity."
+            },
+            {
+                "id": 71,
+                "question": "Which aspect of Diwali best reflects environmental responsibility?",
+                "options": {
+                    "A": "Using more plastic decorations for convenience",
+                    "B": "Burning large amounts of firecrackers",
+                    "C": "Choosing eco-friendly decorations and reducing waste",
+                    "D": "Leaving lights on continuously for days"
+                },
+                "correctAnswer": "C",
+                "explanation": "Eco-friendly decorations and reduced waste help minimize environmental impact while still allowing festive celebration."
+            },
+            {
+                "id": 72,
+                "question": "Why is Diwali associated with new beginnings in many traditions?",
+                "options": {
+                    "A": "It marks the start of the global calendar year",
+                    "B": "It symbolizes renewal, reflection, and positive change",
+                    "C": "It is linked only to business profits",
+                    "D": "It ends all cultural traditions"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali represents renewal and positive transformation, encouraging people to start fresh with good intentions."
+            },
+            {
+                "id": 73,
+                "question": "What does the lighting of multiple lamps together symbolize in Diwali?",
+                "options": {
+                    "A": "Individual success over others",
+                    "B": "Collective effort creating greater brightness and positivity",
+                    "C": "Competition between families",
+                    "D": "Replacement of traditional values"
+                },
+                "correctAnswer": "B",
+                "explanation": "Many lamps together symbolize unity and how collective goodness creates greater positive impact."
+            },
+            {
+                "id": 74,
+                "question": "Why do some communities perform cultural performances during Diwali?",
+                "options": {
+                    "A": "To replace religious rituals",
+                    "B": "To promote entertainment only",
+                    "C": "To celebrate cultural heritage and shared joy",
+                    "D": "To compete for prizes only"
+                },
+                "correctAnswer": "C",
+                "explanation": "Cultural performances celebrate heritage, storytelling, and shared joy within communities."
+            },
+            {
+                "id": 75,
+                "question": "What does Diwali teach about personal conduct?",
+                "options": {
+                    "A": "Only success matters",
+                    "B": "Ethical behavior and kindness are important",
+                    "C": "Competition is the highest value",
+                    "D": "Traditions should not be followed"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali emphasizes kindness, ethics, and moral behavior as important aspects of life."
+            },
+            {
+                "id": 76,
+                "question": "Why is gratitude emphasized during Diwali celebrations?",
+                "options": {
+                    "A": "To ignore challenges in life",
+                    "B": "To acknowledge blessings and foster positivity",
+                    "C": "To reduce celebrations",
+                    "D": "To focus only on material wealth"
+                },
+                "correctAnswer": "B",
+                "explanation": "Gratitude helps people recognize blessings, encouraging positivity and emotional well-being."
+            },
+            {
+                "id": 77,
+                "question": "What role do sweets play in Diwali traditions?",
+                "options": {
+                    "A": "They are only decorative items",
+                    "B": "They symbolize sharing joy and goodwill",
+                    "C": "They replace meals completely",
+                    "D": "They are used only in religious rituals"
+                },
+                "correctAnswer": "B",
+                "explanation": "Sweets represent sharing happiness, hospitality, and goodwill among people."
+            },
+            {
+                "id": 78,
+                "question": "Which behavior aligns with the spirit of Diwali?",
+                "options": {
+                    "A": "Ignoring others' happiness",
+                    "B": "Practicing generosity and compassion",
+                    "C": "Avoiding all celebrations",
+                    "D": "Focusing only on material gain"
+                },
+                "correctAnswer": "B",
+                "explanation": "Generosity and compassion reflect the core values of Diwali, promoting harmony and kindness."
+            },
+            {
+                "id": 79,
+                "question": "Why is Diwali often called a festival of hope?",
+                "options": {
+                    "A": "It focuses on predicting the future",
+                    "B": "It symbolizes optimism and the triumph of good over adversity",
+                    "C": "It avoids all traditions",
+                    "D": "It is only about entertainment"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali symbolizes hope by celebrating the victory of good, wisdom, and positivity over challenges."
+            },
+            {
+                "id": 80,
+                "question": "What is a key lesson from Diwali that applies to daily life?",
+                "options": {
+                    "A": "Only festivals are important times for kindness",
+                    "B": "Kindness, truth, and positivity should guide everyday actions",
+                    "C": "Traditions are only symbolic",
+                    "D": "Celebrations should be competitive"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali encourages applying values like kindness, truth, and positivity in everyday life, not just during festivals."
+            },
+            {
+                "id": 81,
+                "question": "Which aspect of Diwali most clearly supports intergenerational learning?",
+                "options": {
+                    "A": "Children learning traditions from elders through participation",
+                    "B": "Only adults celebrating independently",
+                    "C": "Avoiding family gatherings",
+                    "D": "Replacing traditions with modern trends"
+                },
+                "correctAnswer": "A",
+                "explanation": "Diwali helps transmit cultural knowledge and values across generations as children actively learn traditions from elders."
+            },
+            {
+                "id": 82,
+                "question": "What does the use of colors in rangoli designs primarily represent?",
+                "options": {
+                    "A": "Competition between households",
+                    "B": "Aesthetic beauty and welcoming energy",
+                    "C": "Measurement of space",
+                    "D": "Religious rules only"
+                },
+                "correctAnswer": "B",
+                "explanation": "Colors in rangoli symbolize beauty, joy, and welcoming positive energy into the home."
+            },
+            {
+                "id": 83,
+                "question": "Why is Diwali associated with spiritual reflection in many traditions?",
+                "options": {
+                    "A": "It encourages self-awareness and moral growth",
+                    "B": "It discourages personal thinking",
+                    "C": "It focuses only on external celebrations",
+                    "D": "It is unrelated to spirituality"
+                },
+                "correctAnswer": "A",
+                "explanation": "Diwali encourages individuals to reflect on their actions and pursue moral and spiritual growth."
+            },
+            {
+                "id": 84,
+                "question": "Which practice best reflects harmony with nature during Diwali?",
+                "options": {
+                    "A": "Increasing firecracker usage",
+                    "B": "Using eco-friendly materials and reducing pollution",
+                    "C": "Throwing waste in open areas",
+                    "D": "Leaving decorations behind after use"
+                },
+                "correctAnswer": "B",
+                "explanation": "Eco-friendly practices help reduce environmental harm while preserving the spirit of celebration."
+            },
+            {
+                "id": 85,
+                "question": "What is the significance of light in Diwali beyond physical illumination?",
+                "options": {
+                    "A": "It represents electricity usage",
+                    "B": "It symbolizes wisdom, clarity, and positivity",
+                    "C": "It is only decorative",
+                    "D": "It marks nighttime activity"
+                },
+                "correctAnswer": "B",
+                "explanation": "Light symbolizes knowledge, wisdom, and positive energy overcoming ignorance and negativity."
+            },
+            {
+                "id": 86,
+                "question": "Why do people often forgive past misunderstandings during Diwali?",
+                "options": {
+                    "A": "To comply with legal requirements",
+                    "B": "To promote harmony, peace, and renewed relationships",
+                    "C": "To avoid celebrations",
+                    "D": "To reduce social interaction permanently"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali encourages forgiveness and reconciliation, strengthening relationships and promoting harmony."
+            },
+            {
+                "id": 87,
+                "question": "Which value is reinforced by sharing meals during Diwali?",
+                "options": {
+                    "A": "Isolation",
+                    "B": "Generosity and togetherness",
+                    "C": "Competition",
+                    "D": "Self-centeredness"
+                },
+                "correctAnswer": "B",
+                "explanation": "Sharing meals reflects generosity, unity, and the joy of togetherness."
+            },
+            {
+                "id": 88,
+                "question": "What does Diwali teach about handling difficulties in life?",
+                "options": {
+                    "A": "Avoid challenges completely",
+                    "B": "Rely only on luck",
+                    "C": "Use wisdom, hope, and perseverance to overcome them",
+                    "D": "Ignore problems"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali symbolizes overcoming difficulties through wisdom, hope, and perseverance."
+            },
+            {
+                "id": 89,
+                "question": "Why is Diwali considered a time for strengthening relationships?",
+                "options": {
+                    "A": "Because people avoid each other",
+                    "B": "Because it encourages visits, communication, and shared celebrations",
+                    "C": "Because it discourages interaction",
+                    "D": "Because it is only a private festival"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali strengthens relationships through social visits, shared meals, and collective celebrations."
+            },
+            {
+                "id": 90,
+                "question": "Which statement best describes Diwali’s universal message?",
+                "options": {
+                    "A": "Only cultural rituals matter",
+                    "B": "Material wealth is the main goal",
+                    "C": "Goodness, hope, and truth are universal values",
+                    "D": "Festivals are only for entertainment"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali conveys universal values like goodness, hope, truth, and compassion that apply beyond cultural boundaries."
+            },
+            {
+                "id": 91,
+                "question": "What does Diwali primarily encourage in terms of personal mindset?",
+                "options": {
+                    "A": "Fear of change",
+                    "B": "Negativity and doubt",
+                    "C": "Optimism and positive transformation",
+                    "D": "Indifference toward others"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali encourages optimism, renewal, and positive transformation by focusing on light, hope, and goodness."
+            },
+            {
+                "id": 92,
+                "question": "Why are community gatherings important during Diwali?",
+                "options": {
+                    "A": "They increase competition",
+                    "B": "They strengthen social bonds and shared cultural identity",
+                    "C": "They replace family traditions",
+                    "D": "They are required by law"
+                },
+                "correctAnswer": "B",
+                "explanation": "Community gatherings reinforce social connections and shared cultural values during Diwali."
+            },
+            {
+                "id": 93,
+                "question": "What is the significance of cleaning and decorating public spaces during Diwali?",
+                "options": {
+                    "A": "It is only for appearance",
+                    "B": "It symbolizes collective pride and welcoming positivity",
+                    "C": "It replaces personal rituals",
+                    "D": "It is unrelated to the festival"
+                },
+                "correctAnswer": "B",
+                "explanation": "Cleaning and decorating public spaces reflect collective responsibility and the welcoming of positive energy."
+            },
+            {
+                "id": 94,
+                "question": "Why is Diwali associated with forgiveness in many traditions?",
+                "options": {
+                    "A": "To avoid celebrations",
+                    "B": "To reduce social interaction",
+                    "C": "To promote peace and renewed relationships",
+                    "D": "To end traditions"
+                },
+                "correctAnswer": "C",
+                "explanation": "Forgiveness during Diwali helps restore relationships and promote peace and harmony."
+            },
+            {
+                "id": 95,
+                "question": "Which concept best describes the philosophical essence of Diwali?",
+                "options": {
+                    "A": "Material accumulation",
+                    "B": "Victory of truth and knowledge over ignorance",
+                    "C": "Entertainment only",
+                    "D": "Seasonal celebration only"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali represents the victory of truth, knowledge, and righteousness over ignorance and negativity."
+            },
+            {
+                "id": 96,
+                "question": "Why is Diwali often linked with prosperity beyond wealth?",
+                "options": {
+                    "A": "Because it focuses only on money",
+                    "B": "Because it includes health, happiness, and well-being",
+                    "C": "Because it ignores spiritual values",
+                    "D": "Because it replaces other festivals"
+                },
+                "correctAnswer": "B",
+                "explanation": "Prosperity in Diwali includes holistic well-being such as health, happiness, wisdom, and harmony."
+            },
+            {
+                "id": 97,
+                "question": "What does participating in Diwali rituals together signify?",
+                "options": {
+                    "A": "Individual isolation",
+                    "B": "Shared cultural identity and unity",
+                    "C": "Competition between families",
+                    "D": "Avoidance of tradition"
+                },
+                "correctAnswer": "B",
+                "explanation": "Joint participation in rituals strengthens unity and shared cultural identity."
+            },
+            {
+                "id": 98,
+                "question": "Why is Diwali considered relevant in modern times?",
+                "options": {
+                    "A": "It is only a historical event",
+                    "B": "Its values of hope, kindness, and resilience remain timeless",
+                    "C": "It is only about decorations",
+                    "D": "It discourages modern life"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diwali’s core values are timeless and continue to be meaningful in modern life."
+            },
+            {
+                "id": 99,
+                "question": "What does Diwali teach about balancing tradition and modern life?",
+                "options": {
+                    "A": "Traditions should be completely replaced",
+                    "B": "Modern life should ignore culture",
+                    "C": "Both tradition and modern practices can coexist harmoniously",
+                    "D": "Only modern practices matter"
+                },
+                "correctAnswer": "C",
+                "explanation": "Diwali shows that tradition and modernity can coexist when values are preserved while adapting practices responsibly."
+            },
+            {
+                "id": 100,
+                "question": "What is the ultimate takeaway from celebrating Diwali?",
+                "options": {
+                    "A": "Festivals are only for entertainment",
+                    "B": "Only wealth defines success",
+                    "C": "Light, goodness, and hope should guide life",
+                    "D": "Traditions should not evolve"
+                },
+                "correctAnswer": "C",
+                "explanation": "The ultimate message of Diwali is that light, goodness, wisdom, and hope should guide human life and actions."
+            }
+        ]
+    }
+}

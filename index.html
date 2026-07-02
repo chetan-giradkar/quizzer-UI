@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MCQ Quiz App</title>
+<style>
+  :root {
+    --primary: #4f46e5;
+    --primary-dark: #4338ca;
+    --success: #10b981;
+    --success-light: #d1fae5;
+    --danger: #ef4444;
+    --danger-light: #fee2e2;
+    --warning: #f59e0b;
+    --bg: #f3f4f6;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --shadow: 0 10px 25px -5px rgba(0,0,0,0.08), 0 8px 10px -6px rgba(0,0,0,0.05);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: var(--text);
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    background: var(--card);
+    border-radius: 16px 16px 0 0;
+    padding: 24px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    box-shadow: var(--shadow);
+  }
+  .header h1 { font-size: 22px; color: var(--primary-dark); }
+  .header .meta { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .score-badge {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff; padding: 8px 16px; border-radius: 20px;
+    font-weight: 600; font-size: 14px;
+  }
+
+  /* Progress */
+  .progress-bar {
+    background: var(--card);
+    padding: 12px 28px;
+    border-bottom: 1px solid var(--border);
+  }
+  .progress-track {
+    height: 8px; background: var(--border); border-radius: 4px; overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%; background: linear-gradient(90deg, var(--primary), var(--success));
+    transition: width 0.4s ease; border-radius: 4px;
+  }
+  .progress-text { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+  /* Quiz card */
+  .quiz-card {
+    background: var(--card);
+    padding: 32px 28px;
+    box-shadow: var(--shadow);
+  }
+  .question-meta {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 16px;
+  }
+  .q-number {
+    font-size: 12px; font-weight: 700; color: var(--primary);
+    text-transform: uppercase; letter-spacing: 1px;
+  }
+  .timer {
+    display: flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 20px;
+    font-weight: 600; font-size: 14px;
+    background: var(--success-light); color: var(--success);
+    transition: all 0.3s;
+  }
+  .timer.warning { background: #fef3c7; color: var(--warning); }
+  .timer.danger { background: var(--danger-light); color: var(--danger); animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.05);} }
+  .timer svg { width: 16px; height: 16px; }
+
+  .question-text {
+    font-size: 20px; font-weight: 600; line-height: 1.5;
+    margin-bottom: 24px; color: var(--text);
+  }
+
+  /* Options */
+  .options { display: flex; flex-direction: column; gap: 12px; }
+  .option {
+    display: flex; align-items: center; gap: 14px;
+    padding: 16px 20px; border: 2px solid var(--border);
+    border-radius: 12px; cursor: pointer; transition: all 0.2s;
+    background: #fafbfc; user-select: none;
+  }
+  .option:hover:not(.disabled) {
+    border-color: var(--primary); background: #eef2ff; transform: translateX(4px);
+  }
+  .option.selected { border-color: var(--primary); background: #eef2ff; }
+  .option.disabled { cursor: not-allowed; }
+  .option.correct {
+    border-color: var(--success); background: var(--success-light);
+    animation: shake 0.4s;
+  }
+  .option.wrong {
+    border-color: var(--danger); background: var(--danger-light);
+    animation: shake 0.4s;
+  }
+  @keyframes shake {
+    0%,100%{transform:translateX(0);}
+    25%{transform:translateX(-4px);}
+    75%{transform:translateX(4px);}
+  }
+  .option-label {
+    width: 32px; height: 32px; border-radius: 50%;
+    background: #fff; border: 2px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; color: var(--muted); flex-shrink: 0;
+  }
+  .option.correct .option-label { background: var(--success); color: #fff; border-color: var(--success); }
+  .option.wrong .option-label { background: var(--danger); color: #fff; border-color: var(--danger); }
+  .option-text { flex: 1; font-size: 15px; line-height: 1.4; }
+  .option-icon { font-size: 20px; font-weight: bold; }
+
+  /* Explanation */
+  .explanation {
+    margin-top: 20px; padding: 16px 20px;
+    background: #f0f9ff; border-left: 4px solid var(--primary);
+    border-radius: 8px; font-size: 14px; line-height: 1.6;
+    display: none;
+  }
+  .explanation.show { display: block; animation: slideIn 0.3s ease; }
+  @keyframes slideIn { from{opacity:0;transform:translateY(-10px);} to{opacity:1;transform:translateY(0);} }
+  .explanation strong { color: var(--primary-dark); }
+
+  /* Buttons */
+  .actions {
+    margin-top: 24px; display: flex; gap: 12px; justify-content: flex-end;
+  }
+  .btn {
+    padding: 12px 28px; border: none; border-radius: 10px;
+    font-size: 15px; font-weight: 600; cursor: pointer;
+    transition: all 0.2s; display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover:not(:disabled) { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 6px 12px rgba(79,70,229,0.3); }
+  .btn-primary:disabled { background: #cbd5e1; cursor: not-allowed; }
+  .btn-secondary { background: #fff; color: var(--text); border: 2px solid var(--border); }
+  .btn-secondary:hover { background: var(--bg); }
+
+  /* Results */
+  .results-card {
+    background: var(--card); padding: 48px 32px; text-align: center;
+    border-radius: 0 0 16px 16px; box-shadow: var(--shadow);
+  }
+  .results-card.hidden, .quiz-card.hidden, .header.hidden, .progress-bar.hidden { display: none; }
+  .score-circle {
+    width: 140px; height: 140px; border-radius: 50%;
+    margin: 0 auto 24px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    background: conic-gradient(var(--success) 0deg, var(--border) 0deg);
+    position: relative;
+  }
+  .score-circle::before {
+    content: ''; position: absolute; inset: 12px;
+    background: #fff; border-radius: 50%;
+  }
+  .score-circle span {
+    position: relative; z-index: 1;
+    font-size: 36px; font-weight: 800; color: var(--text);
+  }
+  .score-circle small { position: relative; z-index: 1; color: var(--muted); font-size: 12px; }
+  .results-title { font-size: 28px; margin-bottom: 8px; }
+  .results-subtitle { color: var(--muted); margin-bottom: 28px; }
+  .stats { display: flex; justify-content: center; gap: 32px; margin-bottom: 32px; flex-wrap: wrap; }
+  .stat { text-align: center; }
+  .stat-value { font-size: 24px; font-weight: 700; }
+  .stat-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+  .stat-value.green { color: var(--success); }
+  .stat-value.red { color: var(--danger); }
+  .stat-value.amber { color: var(--warning); }
+
+  /* Review */
+  .review-section { text-align: left; margin-top: 32px; }
+  .review-title { font-size: 18px; margin-bottom: 16px; padding-top: 24px; border-top: 1px solid var(--border); }
+  .review-item {
+    padding: 16px; border-radius: 10px; margin-bottom: 12px;
+    border-left: 4px solid;
+  }
+  .review-item.correct { background: var(--success-light); border-color: var(--success); }
+  .review-item.wrong { background: var(--danger-light); border-color: var(--danger); }
+  .review-item.skipped { background: #fef3c7; border-color: var(--warning); }
+  .review-q { font-weight: 600; margin-bottom: 8px; }
+  .review-a { font-size: 14px; color: var(--muted); }
+  .review-a strong { color: var(--text); }
+
+  /* Upload screen */
+  .upload-screen {
+    background: var(--card); padding: 48px 32px; text-align: center;
+    border-radius: 16px; box-shadow: var(--shadow);
+  }
+  .upload-screen h2 { color: var(--primary-dark); margin-bottom: 8px; }
+  .upload-screen p { color: var(--muted); margin-bottom: 28px; }
+  .upload-zone {
+    border: 2px dashed var(--border); border-radius: 12px;
+    padding: 40px; margin-bottom: 20px; transition: all 0.2s; cursor: pointer;
+  }
+  .upload-zone:hover, .upload-zone.dragover {
+    border-color: var(--primary); background: #eef2ff;
+  }
+  .upload-zone svg { width: 48px; height: 48px; color: var(--primary); margin-bottom: 12px; }
+  .demo-btn { margin-top: 12px; }
+
+  @media (max-width: 600px) {
+    .header { padding: 18px 20px; }
+    .quiz-card { padding: 24px 20px; }
+    .question-text { font-size: 17px; }
+    .stats { gap: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Upload Screen -->
+  <div id="uploadScreen" class="upload-screen">
+    <h2>MCQ Quiz Loader</h2>
+    <p>Upload a JSON file conforming to the standard quiz schema</p>
+
+    <div class="upload-zone" id="dropZone">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+      <div><strong>Click to browse</strong> or drag &amp; drop JSON file</div>
+      <input type="file" id="fileInput" accept=".json" hidden />
+    </div>
+
+    <button class="btn btn-secondary demo-btn" onclick="loadDemo()">Try Demo Quiz</button>
+  </div>
+
+  <!-- Quiz Screen -->
+  <div id="quizScreen" style="display:none;">
+    <div class="header" id="quizHeader">
+      <div>
+        <h1 id="quizTitle">Quiz</h1>
+        <div class="meta" id="quizDesc"></div>
+      </div>
+      <div class="score-badge" id="liveScore">Score: 0 / 0</div>
+    </div>
+
+    <div class="progress-bar" id="progressSection">
+      <div class="progress-track"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+      <div class="progress-text" id="progressText">Question 1 of 1</div>
+    </div>
+
+    <div class="quiz-card" id="questionCard">
+      <div class="question-meta">
+        <span class="q-number" id="qNumber">Question 1</span>
+        <div class="timer" id="timer">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span id="timerText">30s</span>
+        </div>
+      </div>
+      <div class="question-text" id="questionText"></div>
+      <div class="options" id="optionsContainer"></div>
+      <div class="explanation" id="explanation"></div>
+      <div class="actions">
+        <button class="btn btn-primary" id="submitBtn" disabled>Submit Answer</button>
+        <button class="btn btn-secondary" id="nextBtn" style="display:none;">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Results Screen -->
+  <div id="resultsScreen" class="results-card" style="display:none;">
+    <div class="score-circle" id="scoreCircle"><span id="finalScore">0</span><small>out of 0</small></div>
+    <div class="results-title" id="resultsTitle">Quiz Complete!</div>
+    <div class="results-subtitle" id="resultsSubtitle"></div>
+    <div class="stats">
+      <div class="stat"><div class="stat-value green" id="correctCount">0</div><div class="stat-label">Correct</div></div>
+      <div class="stat"><div class="stat-value red" id="wrongCount">0</div><div class="stat-label">Wrong</div></div>
+      <div class="stat"><div class="stat-value amber" id="skippedCount">0</div><div class="stat-label">Skipped</div></div>
+      <div class="stat"><div class="stat-value" id="timeTaken">0m</div><div class="stat-label">Time</div></div>
+    </div>
+    <div class="actions" style="justify-content:center;">
+      <button class="btn btn-primary" onclick="restartQuiz()">Retry Quiz</button>
+      <button class="btn btn-secondary" onclick="loadNewQuiz()">Load New Quiz</button>
+    </div>
+    <div class="review-section">
+      <div class="review-title">Review Answers</div>
+      <div id="reviewContainer"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  // ===== Demo Quiz (sample of standardized JSON) =====
+  const DEMO_QUIZ = {
+    "quiz": {
+      "title": "General Knowledge Demo",
+      "description": "A sample quiz to test the application",
+      "timePerQuestion": 30,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which planet is known as the Red Planet?",
+          "options": { "A": "Venus", "B": "Mars", "C": "Jupiter", "D": "Saturn" },
+          "correctAnswer": "B",
+          "explanation": "Mars appears red due to iron oxide (rust) on its surface, hence called the Red Planet."
+        },
+        {
+          "id": 2,
+          "question": "Who wrote the play 'Romeo and Juliet'?",
+          "options": { "A": "Charles Dickens", "B": "Jane Austen", "C": "William Shakespeare", "D": "Mark Twain" },
+          "correctAnswer": "C",
+          "explanation": "Romeo and Juliet was written by William Shakespeare around 1594-1596."
+        },
+        {
+          "id": 3,
+          "question": "What is the chemical symbol for Gold?",
+          "options": { "A": "Go", "B": "Gd", "C": "Au", "D": "Ag" },
+          "correctAnswer": "C",
+          "explanation": "Gold's symbol 'Au' comes from its Latin name 'Aurum', meaning 'shining dawn'."
+        }
+      ]
+    }
+  };
+
+  // ===== State =====
+  let quizData = null;
+  let currentQ = 0;
+  let selectedOption = null;
+  let answered = false;
+  let score = 0;
+  let results = [];
+  let timerInterval = null;
+  let timeLeft = 0;
+  let quizStartTime = 0;
+
+  // ===== File Upload =====
+  const dropZone = document.getElementById('dropZone');
+  const fileInput = document.getElementById('fileInput');
+
+  dropZone.addEventListener('click', () => fileInput.click());
+  dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+  dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+  dropZone.addEventListener('drop', e => {
+    e.preventDefault(); dropZone.classList.remove('dragover');
+    if (e.dataTransfer.files.length) handleFile(e.dataTransfer.files[0]);
+  });
+  fileInput.addEventListener('change', e => { if (e.target.files.length) handleFile(e.target.files[0]); });
+
+  function handleFile(file) {
+    const reader = new FileReader();
+    reader.onload = e => {
+      try {
+        const data = JSON.parse(e.target.result);
+        loadQuiz(data);
+      } catch (err) {
+        alert('Invalid JSON file. Please check the format.\nError: ' + err.message);
+      }
+    };
+    reader.readAsText(file);
+  }
+
+  function loadDemo() { loadQuiz(DEMO_QUIZ); }
+
+  // ===== Quiz Loader =====
+  function loadQuiz(data) {
+    // Support both {quiz:{...}} and direct {...}
+    const quiz = data.quiz || data;
+    if (!quiz.questions || !Array.isArray(quiz.questions) || quiz.questions.length === 0) {
+      alert('Invalid quiz JSON: missing or empty "questions" array.');
+      return;
+    }
+    quizData = quiz;
+    quizData.timePerQuestion = quizData.timePerQuestion || 30;
+
+    document.getElementById('uploadScreen').style.display = 'none';
+    document.getElementById('quizScreen').style.display = 'block';
+    document.getElementById('resultsScreen').style.display = 'none';
+
+    document.getElementById('quizTitle').textContent = quizData.title || 'Quiz';
+    document.getElementById('quizDesc').textContent = quizData.description || '';
+
+    currentQ = 0; score = 0; results = [];
+    quizStartTime = Date.now();
+    renderQuestion();
+  }
+
+  // ===== Render Question =====
+  function renderQuestion() {
+    answered = false;
+    selectedOption = null;
+    const q = quizData.questions[currentQ];
+
+    document.getElementById('qNumber').textContent = `Question ${currentQ + 1}`;
+    document.getElementById('questionText').textContent = q.question;
+    document.getElementById('progressText').textContent = `Question ${currentQ + 1} of ${quizData.questions.length}`;
+    document.getElementById('progressFill').style.width = `${((currentQ) / quizData.questions.length) * 100}%`;
+    document.getElementById('liveScore').textContent = `Score: ${score} / ${quizData.questions.length}`;
+    document.getElementById('explanation').classList.remove('show');
+    document.getElementById('explanation').innerHTML = '';
+
+    const submitBtn = document.getElementById('submitBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    submitBtn.style.display = 'inline-flex';
+    submitBtn.disabled = true;
+    submitBtn.textContent = currentQ === quizData.questions.length - 1 ? 'Submit & Finish' : 'Submit Answer';
+    nextBtn.style.display = 'none';
+
+    // Render options
+    const container = document.getElementById('optionsContainer');
+    container.innerHTML = '';
+    Object.entries(q.options).forEach(([key, value]) => {
+      const div = document.createElement('div');
+      div.className = 'option';
+      div.dataset.key = key;
+      div.innerHTML = `
+        <div class="option-label">${key}</div>
+        <div class="option-text">${value}</div>
+        <div class="option-icon"></div>
+      `;
+      div.addEventListener('click', () => selectOption(div, key));
+      container.appendChild(div);
+    });
+
+    startTimer();
+  }
+
+  // ===== Option Selection =====
+  function selectOption(el, key) {
+    if (answered) return;
+    document.querySelectorAll('.option').forEach(o => o.classList.remove('selected'));
+    el.classList.add('selected');
+    selectedOption = key;
+    document.getElementById('submitBtn').disabled = false;
+  }
+
+  // ===== Timer =====
+  function startTimer() {
+    clearInterval(timerInterval);
+    timeLeft = quizData.timePerQuestion;
+    updateTimerDisplay();
+    timerInterval = setInterval(() => {
+      timeLeft--;
+      updateTimerDisplay();
+      if (timeLeft <= 0) {
+        clearInterval(timerInterval);
+        if (!answered) submitAnswer(true); // auto-submit on timeout
+      }
+    }, 1000);
+  }
+  function updateTimerDisplay() {
+    const timerEl = document.getElementById('timer');
+    document.getElementById('timerText').textContent = `${timeLeft}s`;
+    timerEl.classList.remove('warning', 'danger');
+    if (timeLeft <= 5) timerEl.classList.add('danger');
+    else if (timeLeft <= 10) timerEl.classList.add('warning');
+  }
+
+  // ===== Submit Answer =====
+  function submitAnswer(timedOut = false) {
+    if (answered) return;
+    answered = true;
+    clearInterval(timerInterval);
+
+    const q = quizData.questions[currentQ];
+    const correct = q.correctAnswer;
+    const isCorrect = selectedOption === correct;
+    const isSkipped = timedOut && !selectedOption;
+
+    if (isCorrect) score++;
+    results.push({
+      question: q.question,
+      selected: selectedOption,
+      correct: correct,
+      options: q.options,
+      isCorrect: isCorrect,
+      isSkipped: isSkipped,
+      explanation: q.explanation || ''
+    });
+
+    // Update UI - highlight options
+    document.querySelectorAll('.option').forEach(o => {
+      o.classList.add('disabled');
+      const key = o.dataset.key;
+      const icon = o.querySelector('.option-icon');
+      if (key === correct) {
+        o.classList.add('correct');
+        icon.textContent = '✓';
+      } else if (key === selectedOption && !isCorrect) {
+        o.classList.add('wrong');
+        icon.textContent = '✗';
+      }
+    });
+
+    // Explanation
+    if (q.explanation) {
+      const exp = document.getElementById('explanation');
+      exp.innerHTML = `<strong>${isCorrect ? '✓ Correct!' : (isSkipped ? '⏱ Time Up!' : '✗ Incorrect')}</strong> ${q.explanation}`;
+      exp.classList.add('show');
+    }
+
+    document.getElementById('liveScore').textContent = `Score: ${score} / ${quizData.questions.length}`;
+    document.getElementById('submitBtn').style.display = 'none';
+    document.getElementById('nextBtn').style.display = 'inline-flex';
+    document.getElementById('nextBtn').textContent = currentQ === quizData.questions.length - 1 ? 'View Results →' : 'Next →';
+  }
+
+  // ===== Next Question / Results =====
+  document.getElementById('submitBtn').addEventListener('click', () => submitAnswer(false));
+  document.getElementById('nextBtn').addEventListener('click', () => {
+    if (currentQ < quizData.questions.length - 1) {
+      currentQ++;
+      renderQuestion();
+    } else {
+      showResults();
+    }
+  });
+
+  // ===== Results =====
+  function showResults() {
+    document.getElementById('quizScreen').style.display = 'none';
+    document.getElementById('resultsScreen').style.display = 'block';
+    document.getElementById('progressFill').style.width = '100%';
+
+    const total = quizData.questions.length;
+    const wrong = results.filter(r => !r.isCorrect && !r.isSkipped).length;
+    const skipped = results.filter(r => r.isSkipped).length;
+    const correct = results.filter(r => r.isCorrect).length;
+    const percent = Math.round((score / total) * 100);
+    const mins = Math.floor((Date.now() - quizStartTime) / 60000);
+    const secs = Math.floor(((Date.now() - quizStartTime) % 60000) / 1000);
+
+    document.getElementById('finalScore').textContent = `${percent}%`;
+    document.getElementById('scoreCircle').querySelector('small').textContent = `${score} out of ${total}`;
+    document.getElementById('scoreCircle').style.background = `conic-gradient(var(--success) ${percent * 3.6}deg, var(--border) ${percent * 3.6}deg)`;
+    document.getElementById('correctCount').textContent = correct;
+    document.getElementById('wrongCount').textContent = wrong;
+    document.getElementById('skippedCount').textContent = skipped;
+    document.getElementById('timeTaken').textContent = `${mins}m ${secs}s`;
+
+    let title = 'Keep Practicing!', subtitle = '';
+    if (percent === 100) { title = 'Perfect Score! 🎉'; subtitle = 'Outstanding! You nailed every question.'; }
+    else if (percent >= 80) { title = 'Excellent Work!'; subtitle = 'You have a strong grasp of the topic.'; }
+    else if (percent >= 60) { title = 'Good Job!'; subtitle = 'Solid effort, review the missed questions.'; }
+    else if (percent >= 40) { title = 'Needs Improvement'; subtitle = 'Review the explanations and try again.'; }
+    else { title = 'Keep Practicing!'; subtitle = 'Don\'t give up — review and retry.'; }
+    document.getElementById('resultsTitle').textContent = title;
+    document.getElementById('resultsSubtitle').textContent = subtitle;
+
+    // Review
+    const review = document.getElementById('reviewContainer');
+    review.innerHTML = '';
+    results.forEach((r, i) => {
+      const cls = r.isCorrect ? 'correct' : (r.isSkipped ? 'skipped' : 'wrong');
+      const selText = r.selected ? `${r.selected}. ${r.options[r.selected]}` : 'No answer (timed out)';
+      const corrText = `${r.correct}. ${r.options[r.correct]}`;
+      const div = document.createElement('div');
+      div.className = `review-item ${cls}`;
+      div.innerHTML = `
+        <div class="review-q">${i + 1}. ${r.question}</div>
+        <div class="review-a">Your answer: <strong>${selText}</strong></div>
+        <div class="review-a">Correct answer: <strong>${corrText}</strong></div>
+        ${r.explanation ? `<div class="review-a" style="margin-top:6px;"><em>${r.explanation}</em></div>` : ''}
+      `;
+      review.appendChild(div);
+    });
+  }
+
+  function restartQuiz() {
+    currentQ = 0; score = 0; results = []; quizStartTime = Date.now();
+    document.getElementById('resultsScreen').style.display = 'none';
+    document.getElementById('quizScreen').style.display = 'block';
+    renderQuestion();
+  }
+
+  function loadNewQuiz() {
+    document.getElementById('resultsScreen').style.display = 'none';
+    document.getElementById('uploadScreen').style.display = 'block';
+    fileInput.value = '';
+  }
+</script>
+</body>
+</html>

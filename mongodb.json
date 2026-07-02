@@ -1,0 +1,1209 @@
+{
+    "quiz": {
+        "title": "MongoDB Observability and Debugging with Logs Quiz",
+        "description": "A 100-question quiz on MongoDB observability, logging, monitoring, and debugging failures using observability tools.",
+        "timePerQuestion": 30,
+        "questions": [
+            {
+                "id": 1,
+                "question": "What is the primary purpose of MongoDB logs in observability?",
+                "options": {
+                    "A": "To store application UI data",
+                    "B": "To record database events and operations for debugging and monitoring",
+                    "C": "To replace backups",
+                    "D": "To encrypt database traffic"
+                },
+                "correctAnswer": "B",
+                "explanation": "MongoDB logs capture database operations, warnings, and errors for troubleshooting and monitoring. The other options are unrelated to logging."
+            },
+            {
+                "id": 2,
+                "question": "Which MongoDB feature is most useful for tracking slow queries?",
+                "options": {
+                    "A": "Change Streams",
+                    "B": "MongoDB Atlas Charts",
+                    "C": "Profiler",
+                    "D": "Replica Sets"
+                },
+                "correctAnswer": "C",
+                "explanation": "The profiler records slow queries and performance metrics. Other options are not designed specifically for query timing analysis."
+            },
+            {
+                "id": 3,
+                "question": "What does high CPU usage in MongoDB often indicate in observability tools?",
+                "options": {
+                    "A": "Efficient indexing",
+                    "B": "Heavy query load or inefficient queries",
+                    "C": "Successful backups",
+                    "D": "Low disk usage"
+                },
+                "correctAnswer": "B",
+                "explanation": "High CPU usage usually signals expensive operations or missing indexes. Other options do not typically cause CPU spikes."
+            },
+            {
+                "id": 4,
+                "question": "Which tool is commonly used in MongoDB Atlas for observability dashboards?",
+                "options": {
+                    "A": "Atlas Monitoring",
+                    "B": "Mongo Shell only",
+                    "C": "FTP logs",
+                    "D": "DNS resolver"
+                },
+                "correctAnswer": "A",
+                "explanation": "Atlas Monitoring provides metrics and dashboards. The other options are unrelated to observability."
+            },
+            {
+                "id": 5,
+                "question": "What is a common cause of 'connection timeout' errors in MongoDB logs?",
+                "options": {
+                    "A": "Too many indexes",
+                    "B": "Network latency or server overload",
+                    "C": "Excessive schema validation",
+                    "D": "Too much disk space"
+                },
+                "correctAnswer": "B",
+                "explanation": "Timeouts typically occur due to network issues or overloaded servers, not indexing or disk size."
+            },
+            {
+                "id": 6,
+                "question": "What does MongoDB's 'oplog' help with?",
+                "options": {
+                    "A": "Encrypting data",
+                    "B": "Storing UI logs",
+                    "C": "Replicating changes in replica sets",
+                    "D": "Compacting collections"
+                },
+                "correctAnswer": "C",
+                "explanation": "The oplog records operations for replication across replica sets. Other options are unrelated."
+            },
+            {
+                "id": 7,
+                "question": "Which metric is most useful for detecting memory pressure in MongoDB?",
+                "options": {
+                    "A": "Page faults",
+                    "B": "Number of collections",
+                    "C": "Index count",
+                    "D": "User connections only"
+                },
+                "correctAnswer": "A",
+                "explanation": "Page faults indicate memory pressure when data is not in RAM. Other metrics do not directly reflect memory pressure."
+            },
+            {
+                "id": 8,
+                "question": "What does the MongoDB slow query log highlight?",
+                "options": {
+                    "A": "All write operations",
+                    "B": "Queries exceeding a threshold duration",
+                    "C": "Only authentication failures",
+                    "D": "Index creation events only"
+                },
+                "correctAnswer": "B",
+                "explanation": "Slow query logs capture queries that exceed configured time thresholds."
+            },
+            {
+                "id": 9,
+                "question": "Which observability signal best indicates disk bottlenecks?",
+                "options": {
+                    "A": "High IOPS latency",
+                    "B": "Low query count",
+                    "C": "High connection reuse",
+                    "D": "Increased cache hit ratio"
+                },
+                "correctAnswer": "A",
+                "explanation": "High I/O latency indicates disk bottlenecks. The other metrics suggest healthy performance."
+            },
+            {
+                "id": 10,
+                "question": "What is the purpose of MongoDB change streams?",
+                "options": {
+                    "A": "Monitor real-time data changes",
+                    "B": "Compress logs",
+                    "C": "Encrypt replication",
+                    "D": "Backup automation"
+                },
+                "correctAnswer": "A",
+                "explanation": "Change streams allow real-time tracking of database changes. Other options are incorrect."
+            },
+            {
+                "id": 11,
+                "question": "Which log level is most useful for production debugging without excessive noise?",
+                "options": {
+                    "A": "DEBUG",
+                    "B": "TRACE",
+                    "C": "INFO",
+                    "D": "OFF"
+                },
+                "correctAnswer": "C",
+                "explanation": "INFO provides useful operational insight without excessive verbosity. DEBUG/TRACE are too noisy."
+            },
+            {
+                "id": 12,
+                "question": "What does a high number of rejected connections usually indicate?",
+                "options": {
+                    "A": "Proper authentication",
+                    "B": "Connection limit exhaustion",
+                    "C": "Index optimization",
+                    "D": "Cache efficiency"
+                },
+                "correctAnswer": "B",
+                "explanation": "Rejected connections often occur when connection limits are reached."
+            },
+            {
+                "id": 13,
+                "question": "Which MongoDB tool helps correlate logs with performance metrics?",
+                "options": {
+                    "A": "Atlas Observability Integration",
+                    "B": "MongoDB Compass only",
+                    "C": "CSV exporter",
+                    "D": "DNS logs"
+                },
+                "correctAnswer": "A",
+                "explanation": "Atlas integrates logs and metrics for correlation. Other tools are not designed for observability correlation."
+            },
+            {
+                "id": 14,
+                "question": "What does a high cache hit ratio indicate?",
+                "options": {
+                    "A": "Inefficient queries",
+                    "B": "Effective memory usage",
+                    "C": "Disk failure",
+                    "D": "Network congestion"
+                },
+                "correctAnswer": "B",
+                "explanation": "A high cache hit ratio means data is served from memory efficiently."
+            },
+            {
+                "id": 15,
+                "question": "Which symptom is most likely caused by missing indexes?",
+                "options": {
+                    "A": "High CPU usage during queries",
+                    "B": "Reduced authentication latency",
+                    "C": "Lower disk usage",
+                    "D": "Fewer connections"
+                },
+                "correctAnswer": "A",
+                "explanation": "Missing indexes cause full collection scans, increasing CPU usage."
+            },
+            {
+                "id": 16,
+                "question": "What is the role of MongoDB Atlas alerts?",
+                "options": {
+                    "A": "Generate backups",
+                    "B": "Notify on threshold-based metric conditions",
+                    "C": "Encrypt traffic",
+                    "D": "Optimize queries automatically"
+                },
+                "correctAnswer": "B",
+                "explanation": "Alerts notify when metrics exceed thresholds. They do not directly optimize or encrypt."
+            },
+            {
+                "id": 17,
+                "question": "Which metric best indicates replication lag?",
+                "options": {
+                    "A": "Oplog window delay",
+                    "B": "Query count",
+                    "C": "Index size",
+                    "D": "Cache size"
+                },
+                "correctAnswer": "A",
+                "explanation": "Oplog window delay shows how far behind replicas are."
+            },
+            {
+                "id": 18,
+                "question": "What does 'write concern timeout' indicate?",
+                "options": {
+                    "A": "Slow disk reads",
+                    "B": "Write acknowledgment not received in time",
+                    "C": "Too many indexes",
+                    "D": "Invalid schema"
+                },
+                "correctAnswer": "B",
+                "explanation": "It means replication acknowledgments were not received within timeout."
+            },
+            {
+                "id": 19,
+                "question": "Which observability tool is commonly used outside MongoDB for metrics?",
+                "options": {
+                    "A": "Prometheus",
+                    "B": "Mongo Shell",
+                    "C": "BSON viewer",
+                    "D": "GridFS"
+                },
+                "correctAnswer": "A",
+                "explanation": "Prometheus is widely used for metrics collection and monitoring."
+            },
+            {
+                "id": 20,
+                "question": "What is a common cause of high disk usage spikes?",
+                "options": {
+                    "A": "Efficient indexing",
+                    "B": "Bulk writes or logging bursts",
+                    "C": "Low traffic",
+                    "D": "High cache hit rate"
+                },
+                "correctAnswer": "B",
+                "explanation": "Bulk operations or logging surges can spike disk usage."
+            },
+            {
+                "id": 21,
+                "question": "What is the main role of MongoDB query profiler?",
+                "options": {
+                    "A": "Encrypt queries",
+                    "B": "Measure query performance and identify slow operations",
+                    "C": "Compress logs",
+                    "D": "Manage users"
+                },
+                "correctAnswer": "B",
+                "explanation": "Profiler helps analyze query performance."
+            },
+            {
+                "id": 22,
+                "question": "What does high number of dirty pages indicate?",
+                "options": {
+                    "A": "Efficient writes",
+                    "B": "Heavy write load waiting for flush",
+                    "C": "Low memory usage",
+                    "D": "Healthy cache"
+                },
+                "correctAnswer": "B",
+                "explanation": "Dirty pages indicate pending disk flushes due to write load."
+            },
+            {
+                "id": 23,
+                "question": "Which metric best reflects query efficiency?",
+                "options": {
+                    "A": "Query execution time",
+                    "B": "Number of users",
+                    "C": "Disk size",
+                    "D": "Connection pool size"
+                },
+                "correctAnswer": "A",
+                "explanation": "Execution time directly reflects efficiency."
+            },
+            {
+                "id": 24,
+                "question": "What does WiredTiger cache eviction indicate?",
+                "options": {
+                    "A": "Memory pressure",
+                    "B": "Index creation",
+                    "C": "Authentication failure",
+                    "D": "Replication success"
+                },
+                "correctAnswer": "A",
+                "explanation": "Evictions occur when memory is under pressure."
+            },
+            {
+                "id": 25,
+                "question": "Which log entry helps identify authentication issues?",
+                "options": {
+                    "A": "Slow query logs",
+                    "B": "Security audit logs",
+                    "C": "Profiler logs",
+                    "D": "Index logs"
+                },
+                "correctAnswer": "B",
+                "explanation": "Audit logs track authentication and access events."
+            },
+            {
+                "id": 26,
+                "question": "What is a common cause of high replication lag?",
+                "options": {
+                    "A": "Fast disk",
+                    "B": "Network latency between nodes",
+                    "C": "Too many indexes",
+                    "D": "Small dataset"
+                },
+                "correctAnswer": "B",
+                "explanation": "Network delays slow replication."
+            },
+            {
+                "id": 27,
+                "question": "What does cache miss rate indicate?",
+                "options": {
+                    "A": "Memory efficiency issues",
+                    "B": "Successful indexing",
+                    "C": "High CPU idle time",
+                    "D": "Faster queries"
+                },
+                "correctAnswer": "A",
+                "explanation": "More misses mean data is not in memory."
+            },
+            {
+                "id": 28,
+                "question": "What is a key benefit of centralized logging?",
+                "options": {
+                    "A": "Faster indexing",
+                    "B": "Easier debugging across distributed systems",
+                    "C": "Reduced storage usage",
+                    "D": "Automatic scaling"
+                },
+                "correctAnswer": "B",
+                "explanation": "Centralized logs help trace issues across services."
+            },
+            {
+                "id": 29,
+                "question": "Which tool helps visualize MongoDB metrics over time?",
+                "options": {
+                    "A": "Grafana",
+                    "B": "Mongo Shell",
+                    "C": "BSON inspector",
+                    "D": "GridFS"
+                },
+                "correctAnswer": "A",
+                "explanation": "Grafana visualizes time-series metrics."
+            },
+            {
+                "id": 30,
+                "question": "What does high write latency usually indicate?",
+                "options": {
+                    "A": "Efficient storage",
+                    "B": "Disk or replication bottlenecks",
+                    "C": "Low traffic",
+                    "D": "Index optimization"
+                },
+                "correctAnswer": "B",
+                "explanation": "Slow writes often come from disk or replication delays."
+            },
+            {
+                "id": 31,
+                "question": "What is a key benefit of distributed tracing in MongoDB systems?",
+                "options": {
+                    "A": "Encrypt traffic",
+                    "B": "Track request flow across services",
+                    "C": "Reduce storage size",
+                    "D": "Replace logs"
+                },
+                "correctAnswer": "B",
+                "explanation": "Tracing shows request lifecycle across systems."
+            },
+            {
+                "id": 32,
+                "question": "What does a spike in lock time indicate?",
+                "options": {
+                    "A": "Efficient queries",
+                    "B": "Contention on database resources",
+                    "C": "Low traffic",
+                    "D": "Cache hit improvement"
+                },
+                "correctAnswer": "B",
+                "explanation": "Locks indicate contention on resources."
+            },
+            {
+                "id": 33,
+                "question": "Which metric indicates read performance issues?",
+                "options": {
+                    "A": "High query latency",
+                    "B": "High disk space",
+                    "C": "Low connection count",
+                    "D": "High index count"
+                },
+                "correctAnswer": "A",
+                "explanation": "Slow reads show performance issues."
+            },
+            {
+                "id": 34,
+                "question": "What is the purpose of health checks in MongoDB monitoring?",
+                "options": {
+                    "A": "Encrypt data",
+                    "B": "Verify service availability",
+                    "C": "Compress logs",
+                    "D": "Optimize queries"
+                },
+                "correctAnswer": "B",
+                "explanation": "Health checks ensure nodes are responsive."
+            },
+            {
+                "id": 35,
+                "question": "What does an increase in page faults usually mean?",
+                "options": {
+                    "A": "Better caching",
+                    "B": "Data not fitting in memory",
+                    "C": "Faster queries",
+                    "D": "Index optimization"
+                },
+                "correctAnswer": "B",
+                "explanation": "Page faults occur when data is not in RAM."
+            },
+            {
+                "id": 36,
+                "question": "What is the role of alert thresholds?",
+                "options": {
+                    "A": "Trigger notifications on abnormal metrics",
+                    "B": "Store logs",
+                    "C": "Encrypt backups",
+                    "D": "Increase cache size"
+                },
+                "correctAnswer": "A",
+                "explanation": "Thresholds define alert conditions."
+            },
+            {
+                "id": 37,
+                "question": "What does high number of open connections suggest?",
+                "options": {
+                    "A": "Efficient pooling",
+                    "B": "Potential connection exhaustion risk",
+                    "C": "Low traffic",
+                    "D": "Index issues"
+                },
+                "correctAnswer": "B",
+                "explanation": "Too many connections can exhaust resources."
+            },
+            {
+                "id": 38,
+                "question": "What does query plan analysis help with?",
+                "options": {
+                    "A": "Encrypt queries",
+                    "B": "Understand how MongoDB executes queries",
+                    "C": "Store logs",
+                    "D": "Backup data"
+                },
+                "correctAnswer": "B",
+                "explanation": "Query plans show execution strategy."
+            },
+            {
+                "id": 39,
+                "question": "What does increased disk queue depth indicate?",
+                "options": {
+                    "A": "Idle system",
+                    "B": "I/O saturation",
+                    "C": "Low writes",
+                    "D": "High cache hit"
+                },
+                "correctAnswer": "B",
+                "explanation": "Queue buildup means disk is overloaded."
+            },
+            {
+                "id": 40,
+                "question": "Why are structured logs important?",
+                "options": {
+                    "A": "They reduce storage automatically",
+                    "B": "They enable easier parsing and analysis",
+                    "C": "They encrypt data",
+                    "D": "They replace metrics"
+                },
+                "correctAnswer": "B",
+                "explanation": "Structured logs are machine-readable and easier to analyze."
+            },
+            {
+                "id": 41,
+                "question": "What does high CPU utilization combined with low query throughput often indicate?",
+                "options": {
+                    "A": "Efficient indexing",
+                    "B": "Inefficient queries or contention",
+                    "C": "Healthy scaling",
+                    "D": "Low traffic only"
+                },
+                "correctAnswer": "B",
+                "explanation": "High CPU with low throughput suggests wasted processing due to inefficient queries or contention."
+            },
+            {
+                "id": 42,
+                "question": "What is the main purpose of MongoDB audit logs?",
+                "options": {
+                    "A": "Track schema changes only",
+                    "B": "Record security-relevant database actions",
+                    "C": "Improve query speed",
+                    "D": "Store application metrics"
+                },
+                "correctAnswer": "B",
+                "explanation": "Audit logs track security and access-related events."
+            },
+            {
+                "id": 43,
+                "question": "Which metric is most useful for detecting hotspot shards?",
+                "options": {
+                    "A": "Even query distribution across shards",
+                    "B": "Uneven load and high latency on specific shards",
+                    "C": "Low disk usage",
+                    "D": "High cache hit ratio"
+                },
+                "correctAnswer": "B",
+                "explanation": "Hotspots show uneven load distribution and performance degradation."
+            },
+            {
+                "id": 44,
+                "question": "What does a sudden drop in cache hit ratio indicate?",
+                "options": {
+                    "A": "Improved memory efficiency",
+                    "B": "Working set no longer fits in memory",
+                    "C": "Faster disk I/O",
+                    "D": "Index optimization"
+                },
+                "correctAnswer": "B",
+                "explanation": "A drop means more data is being fetched from disk instead of memory."
+            },
+            {
+                "id": 45,
+                "question": "What is the purpose of distributed tracing in MongoDB-based systems?",
+                "options": {
+                    "A": "Encrypt logs",
+                    "B": "Track request flow across services",
+                    "C": "Replace monitoring tools",
+                    "D": "Compress network traffic"
+                },
+                "correctAnswer": "B",
+                "explanation": "Tracing helps follow requests across distributed services."
+            },
+            {
+                "id": 46,
+                "question": "What does high disk flush time indicate?",
+                "options": {
+                    "A": "Fast writes",
+                    "B": "Storage bottleneck during persistence",
+                    "C": "Low write volume",
+                    "D": "Efficient caching"
+                },
+                "correctAnswer": "B",
+                "explanation": "Slow flushes indicate disk bottlenecks."
+            },
+            {
+                "id": 47,
+                "question": "Which tool is commonly used to aggregate logs from MongoDB in production?",
+                "options": {
+                    "A": "ELK Stack",
+                    "B": "Mongo Shell",
+                    "C": "GridFS",
+                    "D": "BSON inspector"
+                },
+                "correctAnswer": "A",
+                "explanation": "Elasticsearch, Logstash, and Kibana (ELK) are commonly used for log aggregation."
+            },
+            {
+                "id": 48,
+                "question": "What does a high number of rolled back writes indicate?",
+                "options": {
+                    "A": "Successful replication",
+                    "B": "Write conflicts or replication issues",
+                    "C": "Efficient batching",
+                    "D": "Low traffic"
+                },
+                "correctAnswer": "B",
+                "explanation": "Rollbacks happen due to replication conflicts or failures."
+            },
+            {
+                "id": 49,
+                "question": "What is the role of metrics sampling in observability?",
+                "options": {
+                    "A": "Reduce data volume while preserving trends",
+                    "B": "Encrypt metrics",
+                    "C": "Increase storage size",
+                    "D": "Disable logging"
+                },
+                "correctAnswer": "A",
+                "explanation": "Sampling reduces data volume but retains trends."
+            },
+            {
+                "id": 50,
+                "question": "What does elevated oplog window risk indicate?",
+                "options": {
+                    "A": "Replication lag nearing oplog limit",
+                    "B": "Faster writes",
+                    "C": "Better caching",
+                    "D": "Index rebuild success"
+                },
+                "correctAnswer": "A",
+                "explanation": "If lag grows too large, oplog may not retain needed history."
+            },
+            {
+                "id": 51,
+                "question": "What does high lock acquisition time suggest?",
+                "options": {
+                    "A": "Low contention",
+                    "B": "Resource contention in database operations",
+                    "C": "Efficient concurrency",
+                    "D": "Fast queries"
+                },
+                "correctAnswer": "B",
+                "explanation": "Long lock times indicate contention."
+            },
+            {
+                "id": 52,
+                "question": "Which symptom often indicates missing compound indexes?",
+                "options": {
+                    "A": "Efficient range queries",
+                    "B": "Slow multi-field queries",
+                    "C": "Low CPU usage",
+                    "D": "High cache hit ratio"
+                },
+                "correctAnswer": "B",
+                "explanation": "Without compound indexes, multi-field queries degrade."
+            },
+            {
+                "id": 53,
+                "question": "What does a spike in write queue length mean?",
+                "options": {
+                    "A": "Disk or replication bottleneck",
+                    "B": "Low traffic",
+                    "C": "High cache efficiency",
+                    "D": "Index optimization"
+                },
+                "correctAnswer": "A",
+                "explanation": "Queue buildup indicates write backlog."
+            },
+            {
+                "id": 54,
+                "question": "What is the benefit of alert correlation in observability tools?",
+                "options": {
+                    "A": "Reduce false positives and identify root cause patterns",
+                    "B": "Increase logging volume",
+                    "C": "Encrypt alerts",
+                    "D": "Disable metrics"
+                },
+                "correctAnswer": "A",
+                "explanation": "Correlation helps identify related incidents."
+            },
+            {
+                "id": 55,
+                "question": "What does high number of cursor timeouts indicate?",
+                "options": {
+                    "A": "Efficient iteration",
+                    "B": "Slow queries or long-running operations",
+                    "C": "Low traffic",
+                    "D": "Improved indexing"
+                },
+                "correctAnswer": "B",
+                "explanation": "Cursor timeouts occur when operations take too long."
+            },
+            {
+                "id": 56,
+                "question": "What does a growing working set mean?",
+                "options": {
+                    "A": "Improved cache efficiency",
+                    "B": "More frequently accessed data requiring memory",
+                    "C": "Reduced memory usage",
+                    "D": "Faster disk writes"
+                },
+                "correctAnswer": "B",
+                "explanation": "Working set growth means more active data is needed in RAM."
+            },
+            {
+                "id": 57,
+                "question": "What is the purpose of log correlation IDs?",
+                "options": {
+                    "A": "Encrypt logs",
+                    "B": "Track requests across services",
+                    "C": "Compress logs",
+                    "D": "Delete duplicates"
+                },
+                "correctAnswer": "B",
+                "explanation": "Correlation IDs help trace requests end-to-end."
+            },
+            {
+                "id": 58,
+                "question": "What does increased replication oplog apply time indicate?",
+                "options": {
+                    "A": "Faster replication",
+                    "B": "Delay in applying changes on secondary",
+                    "C": "Improved consistency",
+                    "D": "Lower traffic"
+                },
+                "correctAnswer": "B",
+                "explanation": "Slower apply time means lag in replication."
+            },
+            {
+                "id": 59,
+                "question": "Which tool is commonly used for MongoDB performance visualization?",
+                "options": {
+                    "A": "Grafana",
+                    "B": "Mongo Shell",
+                    "C": "FTP logs",
+                    "D": "DNS resolver"
+                },
+                "correctAnswer": "A",
+                "explanation": "Grafana visualizes metrics over time."
+            },
+            {
+                "id": 60,
+                "question": "What does sustained high page fault rate indicate?",
+                "options": {
+                    "A": "Efficient memory usage",
+                    "B": "Insufficient RAM for working set",
+                    "C": "Improved caching",
+                    "D": "Low workload"
+                },
+                "correctAnswer": "B",
+                "explanation": "Page faults increase when memory is insufficient."
+            },
+            {
+                "id": 61,
+                "question": "What does a sustained increase in disk read latency usually indicate?",
+                "options": {
+                    "A": "Efficient caching",
+                    "B": "Storage bottleneck or working set exceeding memory",
+                    "C": "Low traffic",
+                    "D": "Index optimization"
+                },
+                "correctAnswer": "B",
+                "explanation": "High read latency often means the system is hitting disk frequently due to insufficient memory or slow storage."
+            },
+            {
+                "id": 62,
+                "question": "What is the purpose of MongoDB diagnostic logs?",
+                "options": {
+                    "A": "Store application analytics",
+                    "B": "Capture internal server events for troubleshooting",
+                    "C": "Replace monitoring dashboards",
+                    "D": "Encrypt replication traffic"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diagnostic logs provide internal server-level details for debugging issues."
+            },
+            {
+                "id": 63,
+                "question": "What does high write amplification indicate in MongoDB storage engines?",
+                "options": {
+                    "A": "Efficient disk usage",
+                    "B": "Extra disk operations per logical write",
+                    "C": "Low throughput workload",
+                    "D": "Reduced replication lag"
+                },
+                "correctAnswer": "B",
+                "explanation": "Write amplification means more physical writes than logical writes."
+            },
+            {
+                "id": 64,
+                "question": "Which metric helps identify uneven shard distribution?",
+                "options": {
+                    "A": "Even query latency across shards",
+                    "B": "Skewed data and request load per shard",
+                    "C": "Low index count",
+                    "D": "High cache hit ratio everywhere"
+                },
+                "correctAnswer": "B",
+                "explanation": "Uneven load or data distribution indicates shard imbalance."
+            },
+            {
+                "id": 65,
+                "question": "What does a spike in 'queued readers' typically indicate?",
+                "options": {
+                    "A": "Efficient concurrency",
+                    "B": "Read contention or resource saturation",
+                    "C": "Low query volume",
+                    "D": "Index efficiency"
+                },
+                "correctAnswer": "B",
+                "explanation": "Queued readers indicate reads waiting due to contention."
+            },
+            {
+                "id": 66,
+                "question": "What is the main benefit of structured logging in MongoDB observability?",
+                "options": {
+                    "A": "Faster storage writes",
+                    "B": "Easier parsing and querying of logs",
+                    "C": "Automatic indexing",
+                    "D": "Elimination of errors"
+                },
+                "correctAnswer": "B",
+                "explanation": "Structured logs are machine-readable and easier to analyze."
+            },
+            {
+                "id": 67,
+                "question": "What does a rising number of background flushing tasks suggest?",
+                "options": {
+                    "A": "Efficient cache management",
+                    "B": "Disk pressure from dirty pages",
+                    "C": "Low write activity",
+                    "D": "Index optimization"
+                },
+                "correctAnswer": "B",
+                "explanation": "Flushing increases when memory must be written to disk frequently."
+            },
+            {
+                "id": 68,
+                "question": "What is the purpose of MongoDB telemetry metrics?",
+                "options": {
+                    "A": "Replace logs",
+                    "B": "Provide system health and performance insights",
+                    "C": "Encrypt traffic",
+                    "D": "Store application data"
+                },
+                "correctAnswer": "B",
+                "explanation": "Telemetry provides performance and health monitoring data."
+            },
+            {
+                "id": 69,
+                "question": "What does a high number of failed index builds indicate?",
+                "options": {
+                    "A": "Healthy schema design",
+                    "B": "Resource constraints or schema issues",
+                    "C": "Efficient indexing",
+                    "D": "Low workload"
+                },
+                "correctAnswer": "B",
+                "explanation": "Index failures usually indicate resource or design problems."
+            },
+            {
+                "id": 70,
+                "question": "What does increased network latency between replica set members cause?",
+                "options": {
+                    "A": "Faster writes",
+                    "B": "Replication lag",
+                    "C": "Better consistency",
+                    "D": "Lower CPU usage"
+                },
+                "correctAnswer": "B",
+                "explanation": "Network delays slow replication between nodes."
+            },
+            {
+                "id": 71,
+                "question": "What does high cache eviction rate indicate?",
+                "options": {
+                    "A": "Efficient memory use",
+                    "B": "Memory pressure and working set overflow",
+                    "C": "Low traffic",
+                    "D": "Faster disk performance"
+                },
+                "correctAnswer": "B",
+                "explanation": "Evictions occur when memory is insufficient."
+            },
+            {
+                "id": 72,
+                "question": "What is the purpose of MongoDB explain plans?",
+                "options": {
+                    "A": "Encrypt queries",
+                    "B": "Show query execution strategy",
+                    "C": "Store logs",
+                    "D": "Monitor replication"
+                },
+                "correctAnswer": "B",
+                "explanation": "Explain plans show how queries are executed."
+            },
+            {
+                "id": 73,
+                "question": "What does a spike in connection churn indicate?",
+                "options": {
+                    "A": "Stable pooling",
+                    "B": "Frequent connect/disconnect cycles causing overhead",
+                    "C": "Efficient reuse",
+                    "D": "Low latency"
+                },
+                "correctAnswer": "B",
+                "explanation": "Connection churn increases overhead and reduces efficiency."
+            },
+            {
+                "id": 74,
+                "question": "Which symptom suggests inefficient aggregation pipelines?",
+                "options": {
+                    "A": "Low CPU usage",
+                    "B": "High memory and CPU usage during aggregation",
+                    "C": "Low disk usage",
+                    "D": "High cache hit ratio"
+                },
+                "correctAnswer": "B",
+                "explanation": "Inefficient pipelines consume CPU and memory heavily."
+            },
+            {
+                "id": 75,
+                "question": "What does increasing query queue time indicate?",
+                "options": {
+                    "A": "Faster execution",
+                    "B": "Resource contention before execution",
+                    "C": "Efficient scheduling",
+                    "D": "Low workload"
+                },
+                "correctAnswer": "B",
+                "explanation": "Queue time indicates waiting before execution due to load."
+            },
+            {
+                "id": 76,
+                "question": "What is the benefit of distributed log aggregation?",
+                "options": {
+                    "A": "Faster indexing",
+                    "B": "Centralized troubleshooting across services",
+                    "C": "Reduced replication lag",
+                    "D": "Automatic backups"
+                },
+                "correctAnswer": "B",
+                "explanation": "Aggregated logs help debug distributed systems."
+            },
+            {
+                "id": 77,
+                "question": "What does high disk write latency typically correlate with?",
+                "options": {
+                    "A": "Efficient caching",
+                    "B": "Storage saturation or slow disks",
+                    "C": "Low traffic",
+                    "D": "Index improvements"
+                },
+                "correctAnswer": "B",
+                "explanation": "Slow disk writes indicate storage bottlenecks."
+            },
+            {
+                "id": 78,
+                "question": "What does a sudden drop in throughput with stable CPU indicate?",
+                "options": {
+                    "A": "Improved performance",
+                    "B": "Downstream bottleneck such as disk or network",
+                    "C": "Better indexing",
+                    "D": "Reduced traffic only"
+                },
+                "correctAnswer": "B",
+                "explanation": "If CPU is stable but throughput drops, bottleneck is elsewhere."
+            },
+            {
+                "id": 79,
+                "question": "What is the role of service-level indicators (SLIs) in observability?",
+                "options": {
+                    "A": "Encrypt logs",
+                    "B": "Measure system performance from user perspective",
+                    "C": "Store backups",
+                    "D": "Optimize schemas"
+                },
+                "correctAnswer": "B",
+                "explanation": "SLIs represent user-facing performance metrics."
+            },
+            {
+                "id": 80,
+                "question": "What does increased tail latency (p99) indicate?",
+                "options": {
+                    "A": "Stable system performance",
+                    "B": "Occasional severe slow queries or bottlenecks",
+                    "C": "Improved caching",
+                    "D": "Lower variance always"
+                },
+                "correctAnswer": "B",
+                "explanation": "High tail latency shows worst-case slow operations."
+            },
+            {
+                "id": 81,
+                "question": "What does sustained high CPU usage with low disk I/O usually indicate in MongoDB?",
+                "options": {
+                    "A": "Efficient caching",
+                    "B": "CPU-bound workloads such as inefficient queries or heavy aggregation",
+                    "C": "Disk bottleneck",
+                    "D": "Network saturation"
+                },
+                "correctAnswer": "B",
+                "explanation": "High CPU with low disk I/O typically means computation-heavy queries or inefficient aggregation pipelines."
+            },
+            {
+                "id": 82,
+                "question": "What is the main purpose of MongoDB performance advisor in observability?",
+                "options": {
+                    "A": "Encrypt database traffic",
+                    "B": "Suggest index improvements based on query patterns",
+                    "C": "Replace logging system",
+                    "D": "Monitor network packets"
+                },
+                "correctAnswer": "B",
+                "explanation": "Performance Advisor analyzes queries and recommends indexes."
+            },
+            {
+                "id": 83,
+                "question": "What does a high number of stalled WiredTiger cache entries indicate?",
+                "options": {
+                    "A": "Efficient memory usage",
+                    "B": "Cache contention or memory pressure",
+                    "C": "Low workload",
+                    "D": "Optimized queries"
+                },
+                "correctAnswer": "B",
+                "explanation": "Stalled cache entries indicate memory pressure or contention."
+            },
+            {
+                "id": 84,
+                "question": "What does increasing replica set election frequency suggest?",
+                "options": {
+                    "A": "Stable cluster",
+                    "B": "Node instability or network issues",
+                    "C": "Improved availability",
+                    "D": "Faster writes"
+                },
+                "correctAnswer": "B",
+                "explanation": "Frequent elections usually mean instability or connectivity issues."
+            },
+            {
+                "id": 85,
+                "question": "What is the purpose of tracing spans in distributed observability?",
+                "options": {
+                    "A": "Encrypt logs",
+                    "B": "Represent timed operations within a request flow",
+                    "C": "Store backups",
+                    "D": "Compress metrics"
+                },
+                "correctAnswer": "B",
+                "explanation": "Spans represent timed operations in distributed traces."
+            },
+            {
+                "id": 86,
+                "question": "What does high number of aborted queries indicate?",
+                "options": {
+                    "A": "Efficient execution",
+                    "B": "Client-side cancellations or server-side failures",
+                    "C": "Improved performance",
+                    "D": "Low load"
+                },
+                "correctAnswer": "B",
+                "explanation": "Aborted queries occur due to cancellations or failures."
+            },
+            {
+                "id": 87,
+                "question": "What does increasing disk read queue length imply?",
+                "options": {
+                    "A": "Efficient reads",
+                    "B": "Disk I/O saturation",
+                    "C": "Low traffic",
+                    "D": "Better indexing"
+                },
+                "correctAnswer": "B",
+                "explanation": "Long queues indicate disk overload."
+            },
+            {
+                "id": 88,
+                "question": "What does a spike in replication rollback events indicate?",
+                "options": {
+                    "A": "Stable replication",
+                    "B": "Write conflicts between nodes",
+                    "C": "Improved consistency",
+                    "D": "Lower latency"
+                },
+                "correctAnswer": "B",
+                "explanation": "Rollbacks happen due to replication conflicts."
+            },
+            {
+                "id": 89,
+                "question": "What is the purpose of log retention policies in observability systems?",
+                "options": {
+                    "A": "Delete all logs immediately",
+                    "B": "Control storage duration of logs for compliance and debugging",
+                    "C": "Encrypt logs",
+                    "D": "Improve query speed"
+                },
+                "correctAnswer": "B",
+                "explanation": "Retention policies balance storage and observability needs."
+            },
+            {
+                "id": 90,
+                "question": "What does high index scan ratio indicate?",
+                "options": {
+                    "A": "Efficient targeted queries",
+                    "B": "Suboptimal query patterns or missing indexes",
+                    "C": "Low usage",
+                    "D": "Improved performance always"
+                },
+                "correctAnswer": "B",
+                "explanation": "Too many scans can indicate inefficient query design."
+            },
+            {
+                "id": 91,
+                "question": "What does increasing queue time before query execution suggest?",
+                "options": {
+                    "A": "Efficient scheduling",
+                    "B": "Resource contention or overload",
+                    "C": "Low traffic",
+                    "D": "Better caching"
+                },
+                "correctAnswer": "B",
+                "explanation": "Queue time increases when resources are saturated."
+            },
+            {
+                "id": 92,
+                "question": "What does a spike in replication heartbeat failures usually mean?",
+                "options": {
+                    "A": "Healthy cluster",
+                    "B": "Network instability or node failure",
+                    "C": "Improved connectivity",
+                    "D": "Index corruption"
+                },
+                "correctAnswer": "B",
+                "explanation": "Heartbeat failures indicate communication issues."
+            },
+            {
+                "id": 93,
+                "question": "What is the benefit of using metrics-based alerting in MongoDB?",
+                "options": {
+                    "A": "Replace logs",
+                    "B": "Early detection of system degradation",
+                    "C": "Encrypt traffic",
+                    "D": "Increase storage capacity"
+                },
+                "correctAnswer": "B",
+                "explanation": "Metrics alerts help detect issues early."
+            },
+            {
+                "id": 94,
+                "question": "What does high number of document validation errors indicate?",
+                "options": {
+                    "A": "Schema compliance",
+                    "B": "Invalid writes or schema mismatch",
+                    "C": "Efficient ingestion",
+                    "D": "Low load"
+                },
+                "correctAnswer": "B",
+                "explanation": "Validation errors occur when documents violate schema rules."
+            },
+            {
+                "id": 95,
+                "question": "What does increasing disk write queue depth imply?",
+                "options": {
+                    "A": "Efficient writes",
+                    "B": "Disk saturation or write backlog",
+                    "C": "Low traffic",
+                    "D": "Index optimization"
+                },
+                "correctAnswer": "B",
+                "explanation": "Queue buildup indicates disk pressure."
+            },
+            {
+                "id": 96,
+                "question": "What does a drop in replication throughput indicate?",
+                "options": {
+                    "A": "Faster replication",
+                    "B": "Network or disk bottlenecks in replication pipeline",
+                    "C": "Better consistency",
+                    "D": "Improved caching"
+                },
+                "correctAnswer": "B",
+                "explanation": "Lower throughput indicates replication slowdown."
+            },
+            {
+                "id": 97,
+                "question": "What is the purpose of observability correlation dashboards?",
+                "options": {
+                    "A": "Store logs only",
+                    "B": "Combine logs, metrics, and traces for root cause analysis",
+                    "C": "Encrypt monitoring data",
+                    "D": "Replace databases"
+                },
+                "correctAnswer": "B",
+                "explanation": "Correlation dashboards unify observability signals."
+            },
+            {
+                "id": 98,
+                "question": "What does high number of orphaned documents in sharding suggest?",
+                "options": {
+                    "A": "Healthy distribution",
+                    "B": "Migration or balancing issues",
+                    "C": "Improved performance",
+                    "D": "Low workload"
+                },
+                "correctAnswer": "B",
+                "explanation": "Orphaned docs indicate shard balancing problems."
+            },
+            {
+                "id": 99,
+                "question": "What does increased retry rate in queries indicate?",
+                "options": {
+                    "A": "Stable system",
+                    "B": "Transient failures or contention issues",
+                    "C": "Efficient execution",
+                    "D": "Low latency"
+                },
+                "correctAnswer": "B",
+                "explanation": "Retries indicate instability or conflicts."
+            },
+            {
+                "id": 100,
+                "question": "What is the primary goal of end-to-end observability in MongoDB systems?",
+                "options": {
+                    "A": "Replace backups",
+                    "B": "Understand system behavior through logs, metrics, and traces",
+                    "C": "Encrypt all traffic",
+                    "D": "Eliminate need for indexes"
+                },
+                "correctAnswer": "B",
+                "explanation": "Observability combines signals to understand system behavior."
+            }
+        ]
+    }
+}

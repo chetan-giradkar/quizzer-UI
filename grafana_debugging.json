@@ -1,0 +1,1209 @@
+{
+    "quiz": {
+        "title": "Debugging using Grafana/Azure Monitor/Prometheus/PromQL - Quiz",
+        "description": "A mixed-difficulty quiz covering observability and debugging using Grafana, Azure Monitor, Prometheus, and PromQL.",
+        "timePerQuestion": 30,
+        "questions": [
+            {
+                "id": 1,
+                "question": "In Prometheus, what does it typically indicate when a target is marked as DOWN?",
+                "options": {
+                    "A": "The target is returning HTTP 200 responses",
+                    "B": "Prometheus is successfully scraping metrics from the target",
+                    "C": "The target is unreachable or scraping has failed",
+                    "D": "The target has exceeded its memory limit"
+                },
+                "correctAnswer": "C",
+                "explanation": "A DOWN target means Prometheus cannot successfully scrape metrics from it. A and B describe healthy states, while D is unrelated to Prometheus scraping status."
+            },
+            {
+                "id": 2,
+                "question": "In Grafana, why might an alert evaluate differently than a panel query?",
+                "options": {
+                    "A": "Alerts always use a different database",
+                    "B": "Alerts evaluate queries over a fixed evaluation window, not the dashboard time range",
+                    "C": "Panels cannot use PromQL",
+                    "D": "Alerts only run once per week"
+                },
+                "correctAnswer": "B",
+                "explanation": "Grafana alerts evaluate queries using a defined evaluation interval/window, not the interactive dashboard time range. The other options are incorrect or unrelated."
+            },
+            {
+                "id": 3,
+                "question": "What is the primary purpose of the PromQL function rate()?",
+                "options": {
+                    "A": "To calculate the average value of a gauge metric",
+                    "B": "To compute per-second increase of a counter over a range",
+                    "C": "To filter metrics by label values",
+                    "D": "To restart the Prometheus server"
+                },
+                "correctAnswer": "B",
+                "explanation": "rate() calculates the per-second average rate of increase for counters over a time range. It is commonly used for request rates and similar metrics."
+            },
+            {
+                "id": 4,
+                "question": "How does Azure Monitor's Kusto Query Language (KQL) differ from PromQL?",
+                "options": {
+                    "A": "KQL is used for time series aggregation, PromQL is not",
+                    "B": "PromQL is used for logs, KQL is only for metrics",
+                    "C": "KQL is primarily for querying logs and telemetry, while PromQL is designed for time-series metrics",
+                    "D": "They are identical in syntax and function"
+                },
+                "correctAnswer": "C",
+                "explanation": "KQL is used in Azure Monitor for logs and telemetry analysis, while PromQL is specialized for querying Prometheus time-series metrics."
+            },
+            {
+                "id": 5,
+                "question": "What does label matching in PromQL allow you to do?",
+                "options": {
+                    "A": "Modify metric values directly",
+                    "B": "Filter or select time ranges",
+                    "C": "Select metrics based on key-value label pairs",
+                    "D": "Create dashboards automatically"
+                },
+                "correctAnswer": "C",
+                "explanation": "Label matching in PromQL allows filtering metrics using label key-value pairs, such as selecting only a specific instance or service."
+            },
+            {
+                "id": 6,
+                "question": "In Grafana, what does a 'No data' panel usually indicate?",
+                "options": {
+                    "A": "The database is permanently down",
+                    "B": "The query returned no matching time series for the selected range or filters",
+                    "C": "Grafana is not installed correctly",
+                    "D": "The dashboard is locked"
+                },
+                "correctAnswer": "B",
+                "explanation": "'No data' typically means the query returned no results for the selected time range or label filters, not necessarily a system failure."
+            },
+            {
+                "id": 7,
+                "question": "What does the Prometheus metric 'up' represent?",
+                "options": {
+                    "A": "CPU utilization",
+                    "B": "Whether a target is reachable and successfully scraped",
+                    "C": "Number of active alerts",
+                    "D": "Disk usage percentage"
+                },
+                "correctAnswer": "B",
+                "explanation": "The 'up' metric indicates whether a scrape target is healthy (1) or failing (0)."
+            },
+            {
+                "id": 8,
+                "question": "What is a Prometheus recording rule used for?",
+                "options": {
+                    "A": "Sending alerts to Slack",
+                    "B": "Precomputing frequently used queries for performance",
+                    "C": "Deleting old metrics",
+                    "D": "Installing exporters automatically"
+                },
+                "correctAnswer": "B",
+                "explanation": "Recording rules precompute expressions and store results as new time series, improving query performance."
+            },
+            {
+                "id": 9,
+                "question": "What does histogram_quantile() in PromQL compute?",
+                "options": {
+                    "A": "The average of all samples",
+                    "B": "The maximum value in a dataset",
+                    "C": "Approximate quantiles from histogram buckets",
+                    "D": "The rate of change of a counter"
+                },
+                "correctAnswer": "C",
+                "explanation": "histogram_quantile() estimates quantiles (like p95) from histogram bucket data in Prometheus."
+            },
+            {
+                "id": 10,
+                "question": "In Azure Monitor, what is the key difference between Metrics and Logs?",
+                "options": {
+                    "A": "Metrics are structured time-series data, Logs are detailed event records",
+                    "B": "Logs are faster than metrics",
+                    "C": "Metrics are only for errors",
+                    "D": "Logs cannot be queried"
+                },
+                "correctAnswer": "A",
+                "explanation": "Metrics are numerical time-series data, while logs contain detailed event-level records for deeper analysis."
+            },
+            {
+                "id": 11,
+                "question": "What is the difference between instant vectors and range vectors in PromQL?",
+                "options": {
+                    "A": "Instant vectors represent a single timestamp, range vectors represent a time window",
+                    "B": "Range vectors are faster than instant vectors",
+                    "C": "Instant vectors include historical data",
+                    "D": "They are identical"
+                },
+                "correctAnswer": "A",
+                "explanation": "Instant vectors return values at a single point in time, while range vectors include data over a time interval."
+            },
+            {
+                "id": 12,
+                "question": "What is a common cause of spikes when using rate() incorrectly?",
+                "options": {
+                    "A": "Using rate() on gauge metrics",
+                    "B": "Using rate() on counters with resets and too short windows",
+                    "C": "Using too many labels",
+                    "D": "Using Grafana dashboards"
+                },
+                "correctAnswer": "B",
+                "explanation": "Short range windows or counter resets can cause misleading spikes when using rate()."
+            },
+            {
+                "id": 13,
+                "question": "What is required for Grafana to query Prometheus?",
+                "options": {
+                    "A": "A Kubernetes cluster",
+                    "B": "A configured Prometheus data source",
+                    "C": "A SQL database",
+                    "D": "A Linux kernel module"
+                },
+                "correctAnswer": "B",
+                "explanation": "Grafana needs a configured Prometheus data source to query metrics."
+            },
+            {
+                "id": 14,
+                "question": "What is Prometheus service discovery used for?",
+                "options": {
+                    "A": "Automatically finding scrape targets",
+                    "B": "Encrypting metrics",
+                    "C": "Deleting old dashboards",
+                    "D": "Creating alerts"
+                },
+                "correctAnswer": "A",
+                "explanation": "Service discovery automatically identifies targets (e.g., Kubernetes pods) for scraping."
+            },
+            {
+                "id": 15,
+                "question": "Which PromQL function is useful for detecting missing time series?",
+                "options": {
+                    "A": "absent()",
+                    "B": "sum()",
+                    "C": "rate()",
+                    "D": "histogram_quantile()"
+                },
+                "correctAnswer": "A",
+                "explanation": "absent() returns a result when a time series is missing, useful for detecting outages."
+            },
+            {
+                "id": 16,
+                "question": "What does sum by() do in PromQL?",
+                "options": {
+                    "A": "Sorts metrics by value",
+                    "B": "Aggregates metrics while preserving selected labels",
+                    "C": "Deletes labels",
+                    "D": "Converts metrics to logs"
+                },
+                "correctAnswer": "B",
+                "explanation": "sum by() aggregates values while keeping specified labels, useful for grouping."
+            },
+            {
+                "id": 17,
+                "question": "What is the purpose of Azure Monitor diagnostic settings?",
+                "options": {
+                    "A": "To install Prometheus",
+                    "B": "To route logs and metrics to destinations like Log Analytics",
+                    "C": "To restart services",
+                    "D": "To compress dashboards"
+                },
+                "correctAnswer": "B",
+                "explanation": "Diagnostic settings route telemetry data to destinations like Log Analytics, Event Hub, or storage."
+            },
+            {
+                "id": 18,
+                "question": "What is Grafana Explore mode used for?",
+                "options": {
+                    "A": "Editing dashboards only",
+                    "B": "Ad-hoc querying and troubleshooting data sources",
+                    "C": "Installing plugins",
+                    "D": "User authentication"
+                },
+                "correctAnswer": "B",
+                "explanation": "Explore mode is used for interactive, ad-hoc querying and debugging data sources."
+            },
+            {
+                "id": 19,
+                "question": "What does Prometheus TSDB retention control?",
+                "options": {
+                    "A": "Alert frequency",
+                    "B": "How long metrics data is stored locally",
+                    "C": "Dashboard layout",
+                    "D": "Scrape intervals"
+                },
+                "correctAnswer": "B",
+                "explanation": "Retention determines how long time-series data is stored before being deleted."
+            },
+            {
+                "id": 20,
+                "question": "How does scrape_interval affect Prometheus data?",
+                "options": {
+                    "A": "It changes alert severity",
+                    "B": "It determines how frequently metrics are collected",
+                    "C": "It compresses metrics storage",
+                    "D": "It filters labels automatically"
+                },
+                "correctAnswer": "B",
+                "explanation": "scrape_interval defines how often Prometheus collects metrics from targets, impacting resolution and cost."
+            },
+            {
+                "id": 21,
+                "question": "What does the PromQL expression 'increase(counter[5m])' calculate?",
+                "options": {
+                    "A": "The per-second rate over 5 minutes",
+                    "B": "The total increase of a counter over 5 minutes",
+                    "C": "The maximum value in 5 minutes",
+                    "D": "The average of a gauge over 5 minutes"
+                },
+                "correctAnswer": "B",
+                "explanation": "increase() calculates the total growth of a counter over the specified time range, not per-second rate."
+            },
+            {
+                "id": 22,
+                "question": "In Grafana, what is a data source?",
+                "options": {
+                    "A": "A visualization panel",
+                    "B": "A backend system Grafana queries for data",
+                    "C": "A dashboard theme",
+                    "D": "A type of alert rule"
+                },
+                "correctAnswer": "B",
+                "explanation": "A data source is an external system like Prometheus, Azure Monitor, or Loki that Grafana queries."
+            },
+            {
+                "id": 23,
+                "question": "What is a key benefit of using Prometheus labels?",
+                "options": {
+                    "A": "They reduce memory usage in Grafana only",
+                    "B": "They allow dimensional filtering and grouping of metrics",
+                    "C": "They encrypt metrics data",
+                    "D": "They replace time series entirely"
+                },
+                "correctAnswer": "B",
+                "explanation": "Labels provide dimensionality, enabling filtering and aggregation by attributes like service or instance."
+            },
+            {
+                "id": 24,
+                "question": "What does a 'firing alert' in Prometheus indicate?",
+                "options": {
+                    "A": "The alert rule is disabled",
+                    "B": "The condition defined in the alert is currently true",
+                    "C": "The Prometheus server restarted",
+                    "D": "The dashboard was deleted"
+                },
+                "correctAnswer": "B",
+                "explanation": "A firing alert means the alert condition is currently satisfied."
+            },
+            {
+                "id": 25,
+                "question": "What is the purpose of Azure Log Analytics?",
+                "options": {
+                    "A": "To host virtual machines",
+                    "B": "To query and analyze log data using KQL",
+                    "C": "To replace Prometheus",
+                    "D": "To deploy Kubernetes clusters"
+                },
+                "correctAnswer": "B",
+                "explanation": "Log Analytics allows querying logs and telemetry using Kusto Query Language."
+            },
+            {
+                "id": 26,
+                "question": "Which PromQL function is used to calculate averages over time?",
+                "options": {
+                    "A": "avg_over_time()",
+                    "B": "sum_over_time()",
+                    "C": "rate()",
+                    "D": "count_values()"
+                },
+                "correctAnswer": "A",
+                "explanation": "avg_over_time() computes the average value of a range vector over a time window."
+            },
+            {
+                "id": 27,
+                "question": "What is a common use of Grafana annotations?",
+                "options": {
+                    "A": "To delete metrics",
+                    "B": "To mark events on graphs like deployments or incidents",
+                    "C": "To change dashboard colors",
+                    "D": "To create PromQL queries"
+                },
+                "correctAnswer": "B",
+                "explanation": "Annotations overlay events such as deployments or incidents on time series graphs."
+            },
+            {
+                "id": 28,
+                "question": "What happens when a Prometheus scrape times out?",
+                "options": {
+                    "A": "The target is marked as up",
+                    "B": "The scrape is retried indefinitely",
+                    "C": "The scrape is considered failed and 'up' becomes 0",
+                    "D": "Metrics are cached permanently"
+                },
+                "correctAnswer": "C",
+                "explanation": "A timeout leads to a failed scrape and the 'up' metric is set to 0."
+            },
+            {
+                "id": 29,
+                "question": "What does 'job' label typically represent in Prometheus?",
+                "options": {
+                    "A": "A metric unit",
+                    "B": "A grouping of similar scrape targets",
+                    "C": "A dashboard name",
+                    "D": "A storage engine"
+                },
+                "correctAnswer": "B",
+                "explanation": "The job label groups related targets, like all instances of a service."
+            },
+            {
+                "id": 30,
+                "question": "What is a key advantage of Azure Monitor over basic logging systems?",
+                "options": {
+                    "A": "It only stores text logs",
+                    "B": "It integrates metrics, logs, and traces in one platform",
+                    "C": "It does not support alerts",
+                    "D": "It requires manual scraping configuration"
+                },
+                "correctAnswer": "B",
+                "explanation": "Azure Monitor provides unified observability across metrics, logs, and traces."
+            },
+            {
+                "id": 31,
+                "question": "What does PromQL 'topk(5, metric)' return?",
+                "options": {
+                    "A": "Bottom 5 values",
+                    "B": "Random 5 values",
+                    "C": "Top 5 highest values",
+                    "D": "Average of 5 values"
+                },
+                "correctAnswer": "C",
+                "explanation": "topk() returns the highest N time series based on value."
+            },
+            {
+                "id": 32,
+                "question": "What is a common cause of missing data in Grafana panels?",
+                "options": {
+                    "A": "Incorrect time range selection",
+                    "B": "Too many dashboards",
+                    "C": "Too many alerts",
+                    "D": "High CPU usage on browser only"
+                },
+                "correctAnswer": "A",
+                "explanation": "If the selected time range doesn't include data, Grafana shows no results."
+            },
+            {
+                "id": 33,
+                "question": "What is a Prometheus exporter?",
+                "options": {
+                    "A": "A dashboard plugin",
+                    "B": "A component that exposes metrics in Prometheus format",
+                    "C": "A logging system",
+                    "D": "A query optimizer"
+                },
+                "correctAnswer": "B",
+                "explanation": "Exporters convert application/system metrics into Prometheus-compatible format."
+            },
+            {
+                "id": 34,
+                "question": "What does 'offset' in PromQL do?",
+                "options": {
+                    "A": "Shifts time series backward in time",
+                    "B": "Deletes old data",
+                    "C": "Aggregates labels",
+                    "D": "Changes scrape interval"
+                },
+                "correctAnswer": "A",
+                "explanation": "offset shifts evaluation time, useful for comparing current vs past data."
+            },
+            {
+                "id": 35,
+                "question": "What is the role of Grafana Loki?",
+                "options": {
+                    "A": "Metrics storage",
+                    "B": "Log aggregation system integrated with Grafana",
+                    "C": "Alerting engine only",
+                    "D": "Kubernetes scheduler"
+                },
+                "correctAnswer": "B",
+                "explanation": "Loki is a log aggregation system designed to work with Grafana."
+            },
+            {
+                "id": 36,
+                "question": "What does 'AND' do in PromQL vector matching?",
+                "options": {
+                    "A": "Merges values",
+                    "B": "Returns left-hand series only if matching right-hand series exist",
+                    "C": "Adds values together",
+                    "D": "Sorts metrics"
+                },
+                "correctAnswer": "B",
+                "explanation": "AND performs intersection of matching label sets between vectors."
+            },
+            {
+                "id": 37,
+                "question": "What is a key limitation of Prometheus long-term storage?",
+                "options": {
+                    "A": "It cannot scrape metrics",
+                    "B": "It stores data only locally by default",
+                    "C": "It does not support alerts",
+                    "D": "It requires SQL"
+                },
+                "correctAnswer": "B",
+                "explanation": "Prometheus stores data locally unless extended with remote storage solutions."
+            },
+            {
+                "id": 38,
+                "question": "What does Azure Monitor Metrics Explorer allow you to do?",
+                "options": {
+                    "A": "Write PromQL queries",
+                    "B": "Visualize and analyze metric data interactively",
+                    "C": "Deploy virtual machines",
+                    "D": "Create Kubernetes clusters"
+                },
+                "correctAnswer": "B",
+                "explanation": "Metrics Explorer is used for visualizing and analyzing Azure metrics."
+            },
+            {
+                "id": 39,
+                "question": "What is a common use case for rate() vs increase()?",
+                "options": {
+                    "A": "rate() is for logs, increase() is for metrics",
+                    "B": "rate() for per-second speed, increase() for total change",
+                    "C": "They are interchangeable",
+                    "D": "increase() is deprecated"
+                },
+                "correctAnswer": "B",
+                "explanation": "rate() gives per-second rate, while increase() gives total increase over a range."
+            },
+            {
+                "id": 40,
+                "question": "What does Grafana templating (variables) help with?",
+                "options": {
+                    "A": "Hardcoding dashboards",
+                    "B": "Making dashboards dynamic based on selected values",
+                    "C": "Deleting panels automatically",
+                    "D": "Encrypting data sources"
+                },
+                "correctAnswer": "B",
+                "explanation": "Templating variables allow dynamic filtering and reuse of dashboards."
+            },
+            {
+                "id": 41,
+                "question": "What does the PromQL function 'count_over_time()' do?",
+                "options": {
+                    "A": "Counts the number of samples in a range vector",
+                    "B": "Calculates the sum of values over time",
+                    "C": "Returns the last value in a time range",
+                    "D": "Deletes duplicate metrics"
+                },
+                "correctAnswer": "A",
+                "explanation": "count_over_time() returns the number of samples in a given time window for a range vector."
+            },
+            {
+                "id": 42,
+                "question": "What is a key benefit of Grafana dashboards?",
+                "options": {
+                    "A": "They automatically fix broken metrics",
+                    "B": "They provide visual insight into time-series data",
+                    "C": "They replace Prometheus storage",
+                    "D": "They eliminate the need for labels"
+                },
+                "correctAnswer": "B",
+                "explanation": "Grafana dashboards visualize metrics over time to help identify trends and anomalies."
+            },
+            {
+                "id": 43,
+                "question": "What is a Prometheus 'scrape job'?",
+                "options": {
+                    "A": "A scheduled query in Grafana",
+                    "B": "A configuration that defines a group of targets to scrape",
+                    "C": "A logging pipeline",
+                    "D": "A storage engine"
+                },
+                "correctAnswer": "B",
+                "explanation": "A scrape job defines a set of targets Prometheus collects metrics from."
+            },
+            {
+                "id": 44,
+                "question": "What does 'absent_over_time()' help detect?",
+                "options": {
+                    "A": "High CPU usage",
+                    "B": "Missing metrics in a time range",
+                    "C": "Duplicate logs",
+                    "D": "Slow queries only"
+                },
+                "correctAnswer": "B",
+                "explanation": "absent_over_time() helps identify when metrics disappear over a time window."
+            },
+            {
+                "id": 45,
+                "question": "In Azure Monitor, what is a Log Query Alert based on?",
+                "options": {
+                    "A": "KQL query results",
+                    "B": "PromQL rules",
+                    "C": "Grafana panels",
+                    "D": "CPU hardware interrupts"
+                },
+                "correctAnswer": "A",
+                "explanation": "Log alerts in Azure Monitor are triggered based on KQL query results."
+            },
+            {
+                "id": 46,
+                "question": "What does the PromQL operator '=' do in label matching?",
+                "options": {
+                    "A": "Performs regex matching",
+                    "B": "Exact match of label value",
+                    "C": "Adds values together",
+                    "D": "Sorts series"
+                },
+                "correctAnswer": "B",
+                "explanation": "The '=' operator is used for exact label matching in PromQL."
+            },
+            {
+                "id": 47,
+                "question": "What is a key purpose of Prometheus alertmanager?",
+                "options": {
+                    "A": "Storing metrics",
+                    "B": "Handling alert routing and notifications",
+                    "C": "Running dashboards",
+                    "D": "Scraping metrics"
+                },
+                "correctAnswer": "B",
+                "explanation": "Alertmanager handles deduplication, grouping, and routing of alerts."
+            },
+            {
+                "id": 48,
+                "question": "What is a common use of Grafana heatmaps?",
+                "options": {
+                    "A": "Showing log files",
+                    "B": "Visualizing distributions like latency buckets",
+                    "C": "Managing alerts",
+                    "D": "Editing dashboards"
+                },
+                "correctAnswer": "B",
+                "explanation": "Heatmaps show distributions such as request latency across buckets."
+            },
+            {
+                "id": 49,
+                "question": "What is a key feature of Azure Monitor Workbooks?",
+                "options": {
+                    "A": "They only store logs",
+                    "B": "They provide customizable interactive reports",
+                    "C": "They replace virtual machines",
+                    "D": "They are Prometheus exporters"
+                },
+                "correctAnswer": "B",
+                "explanation": "Workbooks allow interactive, customizable data exploration and reporting."
+            },
+            {
+                "id": 50,
+                "question": "What does PromQL 'label_replace()' do?",
+                "options": {
+                    "A": "Deletes labels",
+                    "B": "Creates or modifies label values using regex",
+                    "C": "Sorts metrics",
+                    "D": "Aggregates time series"
+                },
+                "correctAnswer": "B",
+                "explanation": "label_replace() allows transforming label values using regex rules."
+            },
+            {
+                "id": 51,
+                "question": "What does 'group_left' do in PromQL vector matching?",
+                "options": {
+                    "A": "Forces one-to-one matching only",
+                    "B": "Allows many-to-one matching while preserving left-hand labels",
+                    "C": "Deletes unmatched series",
+                    "D": "Sorts results alphabetically"
+                },
+                "correctAnswer": "B",
+                "explanation": "group_left allows many-to-one joins while keeping left-side labels."
+            },
+            {
+                "id": 52,
+                "question": "What is a key reason for using recording rules in Prometheus?",
+                "options": {
+                    "A": "To reduce dashboard colors",
+                    "B": "To precompute expensive queries for efficiency",
+                    "C": "To delete old metrics",
+                    "D": "To encrypt data"
+                },
+                "correctAnswer": "B",
+                "explanation": "Recording rules store precomputed query results to improve performance."
+            },
+            {
+                "id": 53,
+                "question": "What is a common cause of high cardinality issues in Prometheus?",
+                "options": {
+                    "A": "Too many dashboards",
+                    "B": "Excessive unique label combinations",
+                    "C": "Low scrape interval",
+                    "D": "Using Grafana alerts"
+                },
+                "correctAnswer": "B",
+                "explanation": "High cardinality occurs when too many unique label combinations create too many time series."
+            },
+            {
+                "id": 54,
+                "question": "What does Azure Monitor 'Application Insights' primarily track?",
+                "options": {
+                    "A": "Network hardware only",
+                    "B": "Application performance and telemetry",
+                    "C": "Storage disks only",
+                    "D": "Firewall rules"
+                },
+                "correctAnswer": "B",
+                "explanation": "Application Insights monitors application performance, requests, and dependencies."
+            },
+            {
+                "id": 55,
+                "question": "What is a key use of Grafana alert rules?",
+                "options": {
+                    "A": "To render images",
+                    "B": "To trigger notifications based on query conditions",
+                    "C": "To store logs",
+                    "D": "To compress metrics"
+                },
+                "correctAnswer": "B",
+                "explanation": "Alert rules define conditions that trigger notifications when thresholds are met."
+            },
+            {
+                "id": 56,
+                "question": "What does 'subquery' in PromQL allow?",
+                "options": {
+                    "A": "Nested time range evaluation",
+                    "B": "Deleting series",
+                    "C": "Sorting dashboards",
+                    "D": "Encrypting labels"
+                },
+                "correctAnswer": "A",
+                "explanation": "Subqueries allow evaluating expressions over nested time ranges."
+            },
+            {
+                "id": 57,
+                "question": "What is a key benefit of Azure Monitor's multi-resource querying?",
+                "options": {
+                    "A": "It reduces storage costs",
+                    "B": "It allows querying across multiple resources in one query",
+                    "C": "It disables alerts",
+                    "D": "It replaces dashboards"
+                },
+                "correctAnswer": "B",
+                "explanation": "It enables centralized analysis across multiple Azure resources."
+            },
+            {
+                "id": 58,
+                "question": "What does 'for' clause in Prometheus alerting do?",
+                "options": {
+                    "A": "Delays alert firing until condition persists for a duration",
+                    "B": "Deletes alerts",
+                    "C": "Increases scrape rate",
+                    "D": "Filters labels"
+                },
+                "correctAnswer": "A",
+                "explanation": "The 'for' clause ensures conditions persist before firing alerts, reducing noise."
+            },
+            {
+                "id": 59,
+                "question": "What is a Grafana dashboard variable used for?",
+                "options": {
+                    "A": "Static dashboards only",
+                    "B": "Dynamic filtering of queries",
+                    "C": "Deleting metrics",
+                    "D": "Encrypting data sources"
+                },
+                "correctAnswer": "B",
+                "explanation": "Variables allow dashboards to dynamically filter and reuse queries."
+            },
+            {
+                "id": 60,
+                "question": "What is the main role of Prometheus storage format?",
+                "options": {
+                    "A": "Storing logs only",
+                    "B": "Efficient time-series compression and retrieval",
+                    "C": "Rendering dashboards",
+                    "D": "Running queries in SQL"
+                },
+                "correctAnswer": "B",
+                "explanation": "Prometheus TSDB is optimized for efficient time-series storage and querying."
+            },
+            {
+                "id": 61,
+                "question": "What does the PromQL function 'min_over_time()' return?",
+                "options": {
+                    "A": "The minimum value of a range vector over a time window",
+                    "B": "The most recent value only",
+                    "C": "The average value over time",
+                    "D": "The difference between max and min values"
+                },
+                "correctAnswer": "A",
+                "explanation": "min_over_time() returns the smallest sampled value in a given time range."
+            },
+            {
+                "id": 62,
+                "question": "What is the purpose of Grafana's dashboard folders?",
+                "options": {
+                    "A": "To store Prometheus metrics",
+                    "B": "To organize dashboards into logical groups with access control",
+                    "C": "To store alert rules only",
+                    "D": "To compress dashboard JSON files"
+                },
+                "correctAnswer": "B",
+                "explanation": "Folders help organize dashboards and manage permissions at scale."
+            },
+            {
+                "id": 63,
+                "question": "What is a key function of Prometheus pushgateway?",
+                "options": {
+                    "A": "Scraping Kubernetes metrics",
+                    "B": "Receiving short-lived batch job metrics",
+                    "C": "Storing long-term logs",
+                    "D": "Rendering Grafana dashboards"
+                },
+                "correctAnswer": "B",
+                "explanation": "Pushgateway is used for short-lived jobs that cannot be scraped directly."
+            },
+            {
+                "id": 64,
+                "question": "What does 'avg by (label)' do in PromQL?",
+                "options": {
+                    "A": "Averages values while grouping by specified labels",
+                    "B": "Sorts metrics alphabetically",
+                    "C": "Deletes label sets",
+                    "D": "Converts logs into metrics"
+                },
+                "correctAnswer": "A",
+                "explanation": "It aggregates metrics by computing averages while preserving specified labels."
+            },
+            {
+                "id": 65,
+                "question": "What is a key benefit of Azure Monitor autoscale rules?",
+                "options": {
+                    "A": "They generate dashboards",
+                    "B": "They automatically adjust resource capacity based on metrics",
+                    "C": "They store logs permanently",
+                    "D": "They disable alerts"
+                },
+                "correctAnswer": "B",
+                "explanation": "Autoscale rules dynamically adjust resources based on telemetry signals."
+            },
+            {
+                "id": 66,
+                "question": "What does a Prometheus 'counter' metric represent?",
+                "options": {
+                    "A": "A value that can go up and down",
+                    "B": "A value that only increases over time",
+                    "C": "A static configuration value",
+                    "D": "A timestamp metric"
+                },
+                "correctAnswer": "B",
+                "explanation": "Counters only increase (or reset on restart), making them ideal for rates."
+            },
+            {
+                "id": 67,
+                "question": "What is a key use of Grafana Explore logs view?",
+                "options": {
+                    "A": "Writing Prometheus exporters",
+                    "B": "Debugging and querying logs interactively",
+                    "C": "Creating dashboards only",
+                    "D": "Managing alert routing"
+                },
+                "correctAnswer": "B",
+                "explanation": "Explore logs view allows ad-hoc log querying and troubleshooting."
+            },
+            {
+                "id": 68,
+                "question": "What does 'sum_over_time()' compute in PromQL?",
+                "options": {
+                    "A": "The sum of all samples in a range vector",
+                    "B": "The latest sample only",
+                    "C": "The rate of increase",
+                    "D": "The number of series"
+                },
+                "correctAnswer": "A",
+                "explanation": "sum_over_time() aggregates all sample values within a time window."
+            },
+            {
+                "id": 69,
+                "question": "What is a key feature of Azure Monitor Alerts?",
+                "options": {
+                    "A": "They only work for virtual machines",
+                    "B": "They support action groups for notifications and automation",
+                    "C": "They require PromQL",
+                    "D": "They cannot use logs"
+                },
+                "correctAnswer": "B",
+                "explanation": "Action groups enable notifications, automation, and integrations."
+            },
+            {
+                "id": 70,
+                "question": "What does 'without()' do in PromQL aggregation?",
+                "options": {
+                    "A": "Removes specified labels from grouping",
+                    "B": "Deletes metrics",
+                    "C": "Sorts results",
+                    "D": "Increases scrape interval"
+                },
+                "correctAnswer": "A",
+                "explanation": "without() aggregates while ignoring specified labels."
+            },
+            {
+                "id": 71,
+                "question": "What is a common cause of alert fatigue in observability systems?",
+                "options": {
+                    "A": "Too few dashboards",
+                    "B": "Excessive low-value or noisy alerts",
+                    "C": "Low CPU usage",
+                    "D": "High disk speed"
+                },
+                "correctAnswer": "B",
+                "explanation": "Too many non-actionable alerts overwhelm users and reduce effectiveness."
+            },
+            {
+                "id": 72,
+                "question": "What is a key purpose of Prometheus federation?",
+                "options": {
+                    "A": "Combining multiple Prometheus servers for centralized scraping",
+                    "B": "Deleting old metrics",
+                    "C": "Encrypting logs",
+                    "D": "Rendering Grafana panels"
+                },
+                "correctAnswer": "A",
+                "explanation": "Federation allows hierarchical aggregation of Prometheus servers."
+            },
+            {
+                "id": 73,
+                "question": "What does Azure Monitor 'Metrics Alerts' differ from log alerts in?",
+                "options": {
+                    "A": "They use SQL queries",
+                    "B": "They evaluate numerical time-series metrics",
+                    "C": "They only work offline",
+                    "D": "They require Prometheus exporters"
+                },
+                "correctAnswer": "B",
+                "explanation": "Metric alerts evaluate numeric time-series data, unlike log-based KQL alerts."
+            },
+            {
+                "id": 74,
+                "question": "What is a key advantage of PromQL over simple query languages?",
+                "options": {
+                    "A": "It only works for logs",
+                    "B": "It supports dimensional time-series analysis with labels",
+                    "C": "It requires SQL databases",
+                    "D": "It cannot aggregate data"
+                },
+                "correctAnswer": "B",
+                "explanation": "PromQL is designed for multidimensional time-series queries using labels."
+            },
+            {
+                "id": 75,
+                "question": "What does Grafana 'stat panel' display best?",
+                "options": {
+                    "A": "Raw logs",
+                    "B": "Single numeric values or aggregations",
+                    "C": "Heatmaps only",
+                    "D": "Alert routing rules"
+                },
+                "correctAnswer": "B",
+                "explanation": "Stat panels show single values like current CPU usage or request rate."
+            },
+            {
+                "id": 76,
+                "question": "What is a common use of Prometheus alert thresholds?",
+                "options": {
+                    "A": "Triggering alerts when metrics exceed defined limits",
+                    "B": "Deleting metrics automatically",
+                    "C": "Creating dashboards",
+                    "D": "Reducing scrape intervals"
+                },
+                "correctAnswer": "A",
+                "explanation": "Thresholds define conditions for triggering alerts based on metric values."
+            },
+            {
+                "id": 77,
+                "question": "What does 'clamp_max()' do in PromQL?",
+                "options": {
+                    "A": "Removes negative values",
+                    "B": "Limits metric values to a maximum threshold",
+                    "C": "Aggregates series",
+                    "D": "Deletes labels"
+                },
+                "correctAnswer": "B",
+                "explanation": "clamp_max() restricts values above a threshold to that threshold."
+            },
+            {
+                "id": 78,
+                "question": "What is a key benefit of Azure Monitor's unified alerts?",
+                "options": {
+                    "A": "They only support logs",
+                    "B": "They support metrics, logs, and activity logs in one system",
+                    "C": "They disable automation",
+                    "D": "They require SQL Server"
+                },
+                "correctAnswer": "B",
+                "explanation": "Unified alerts consolidate different telemetry types into one alerting system."
+            },
+            {
+                "id": 79,
+                "question": "What does 'deriv()' do in PromQL?",
+                "options": {
+                    "A": "Estimates derivative of a gauge over time",
+                    "B": "Deletes metrics",
+                    "C": "Sorts labels",
+                    "D": "Converts logs to metrics"
+                },
+                "correctAnswer": "A",
+                "explanation": "deriv() estimates the rate of change of a gauge metric."
+            },
+            {
+                "id": 80,
+                "question": "What is the main purpose of Grafana alert notification channels?",
+                "options": {
+                    "A": "To store metrics",
+                    "B": "To send alerts to external systems like email or Slack",
+                    "C": "To create dashboards",
+                    "D": "To scrape Prometheus"
+                },
+                "correctAnswer": "B",
+                "explanation": "Notification channels route alerts to external communication tools."
+            },
+            {
+                "id": 81,
+                "question": "What does the PromQL function 'stddev_over_time()' calculate?",
+                "options": {
+                    "A": "Standard deviation of values in a range vector",
+                    "B": "Sum of all values in a range",
+                    "C": "Maximum value in a time series",
+                    "D": "Rate of increase of a counter"
+                },
+                "correctAnswer": "A",
+                "explanation": "stddev_over_time() computes the standard deviation over a time window, useful for variability analysis."
+            },
+            {
+                "id": 82,
+                "question": "What is a key purpose of Grafana alert grouping?",
+                "options": {
+                    "A": "To reduce dashboard size",
+                    "B": "To combine related alerts into a single notification",
+                    "C": "To delete duplicate metrics",
+                    "D": "To increase scrape interval"
+                },
+                "correctAnswer": "B",
+                "explanation": "Alert grouping reduces noise by combining related alerts into one notification."
+            },
+            {
+                "id": 83,
+                "question": "What is a key benefit of Azure Monitor's Smart Detection?",
+                "options": {
+                    "A": "It disables metrics collection",
+                    "B": "It automatically detects performance anomalies",
+                    "C": "It replaces dashboards",
+                    "D": "It only works for logs"
+                },
+                "correctAnswer": "B",
+                "explanation": "Smart Detection uses built-in analytics to detect anomalies in application performance."
+            },
+            {
+                "id": 84,
+                "question": "What does PromQL 'changes()' function do?",
+                "options": {
+                    "A": "Counts number of value changes in a time window",
+                    "B": "Calculates average value",
+                    "C": "Deletes stale metrics",
+                    "D": "Sorts time series"
+                },
+                "correctAnswer": "A",
+                "explanation": "changes() counts how many times a time series value changes in a range."
+            },
+            {
+                "id": 85,
+                "question": "What is a key use of Grafana transformations?",
+                "options": {
+                    "A": "To modify query results before visualization",
+                    "B": "To install data sources",
+                    "C": "To delete dashboards",
+                    "D": "To scrape metrics"
+                },
+                "correctAnswer": "A",
+                "explanation": "Transformations allow reshaping, filtering, and combining query results in Grafana."
+            },
+            {
+                "id": 86,
+                "question": "What does Azure Monitor 'Service Map' help visualize?",
+                "options": {
+                    "A": "Storage capacity",
+                    "B": "Dependencies between services and processes",
+                    "C": "CPU usage only",
+                    "D": "Firewall rules"
+                },
+                "correctAnswer": "B",
+                "explanation": "Service Map shows how applications and services depend on each other."
+            },
+            {
+                "id": 87,
+                "question": "What does PromQL 'irate()' differ from 'rate()' in?",
+                "options": {
+                    "A": "It uses a longer time window",
+                    "B": "It calculates instant per-second rate using last two samples",
+                    "C": "It works only for logs",
+                    "D": "It disables counters"
+                },
+                "correctAnswer": "B",
+                "explanation": "irate() uses the last two samples for a more responsive rate calculation."
+            },
+            {
+                "id": 88,
+                "question": "What is a key benefit of Prometheus alert deduplication?",
+                "options": {
+                    "A": "It increases metrics volume",
+                    "B": "It prevents duplicate alert notifications",
+                    "C": "It deletes dashboards",
+                    "D": "It reduces scrape intervals"
+                },
+                "correctAnswer": "B",
+                "explanation": "Deduplication ensures the same alert isn't repeatedly sent multiple times."
+            },
+            {
+                "id": 89,
+                "question": "What is a key feature of Azure Monitor activity logs?",
+                "options": {
+                    "A": "They track only CPU usage",
+                    "B": "They record subscription-level events like resource changes",
+                    "C": "They are PromQL-based",
+                    "D": "They only store metrics"
+                },
+                "correctAnswer": "B",
+                "explanation": "Activity logs capture control-plane events such as resource creation or deletion."
+            },
+            {
+                "id": 90,
+                "question": "What does PromQL 'resets()' function detect?",
+                "options": {
+                    "A": "Dashboard reloads",
+                    "B": "Counter resets due to restarts or overflow",
+                    "C": "Label changes",
+                    "D": "Metric deletion"
+                },
+                "correctAnswer": "B",
+                "explanation": "resets() counts how often a counter resets to zero."
+            },
+            {
+                "id": 91,
+                "question": "What is a key purpose of Grafana Loki label indexing?",
+                "options": {
+                    "A": "Indexing full log content",
+                    "B": "Indexing metadata labels for fast log queries",
+                    "C": "Storing metrics",
+                    "D": "Compressing dashboards"
+                },
+                "correctAnswer": "B",
+                "explanation": "Loki indexes labels instead of full logs for efficient log querying."
+            },
+            {
+                "id": 92,
+                "question": "What does Azure Monitor 'Log Analytics workspace' provide?",
+                "options": {
+                    "A": "Metric scraping engine",
+                    "B": "Centralized log storage and query environment",
+                    "C": "Dashboard rendering only",
+                    "D": "Kubernetes control plane"
+                },
+                "correctAnswer": "B",
+                "explanation": "It is a centralized environment for collecting and querying logs."
+            },
+            {
+                "id": 93,
+                "question": "What is a key use of Prometheus 'exemplar' data?",
+                "options": {
+                    "A": "To store logs",
+                    "B": "To link metrics with traces for debugging",
+                    "C": "To compress TSDB",
+                    "D": "To generate alerts"
+                },
+                "correctAnswer": "B",
+                "explanation": "Exemplars connect metrics with trace data for deeper observability."
+            },
+            {
+                "id": 94,
+                "question": "What does Grafana 'alert silence' do?",
+                "options": {
+                    "A": "Deletes alerts permanently",
+                    "B": "Temporarily suppresses notifications",
+                    "C": "Disables data sources",
+                    "D": "Stops Prometheus scraping"
+                },
+                "correctAnswer": "B",
+                "explanation": "Silences suppress alert notifications temporarily without changing rules."
+            },
+            {
+                "id": 95,
+                "question": "What does PromQL 'label_join()' do?",
+                "options": {
+                    "A": "Deletes labels",
+                    "B": "Combines multiple label values into one",
+                    "C": "Sorts metrics",
+                    "D": "Aggregates counters"
+                },
+                "correctAnswer": "B",
+                "explanation": "label_join() concatenates label values into a new label."
+            },
+            {
+                "id": 96,
+                "question": "What is a key benefit of Azure Monitor Workbooks templates?",
+                "options": {
+                    "A": "They are static reports only",
+                    "B": "They provide reusable prebuilt monitoring views",
+                    "C": "They replace metrics",
+                    "D": "They disable logs"
+                },
+                "correctAnswer": "B",
+                "explanation": "Templates provide reusable dashboards and monitoring views."
+            },
+            {
+                "id": 97,
+                "question": "What does PromQL 'predict_linear()' do?",
+                "options": {
+                    "A": "Predicts future values based on linear regression",
+                    "B": "Deletes time series",
+                    "C": "Sorts metrics",
+                    "D": "Calculates histogram buckets"
+                },
+                "correctAnswer": "A",
+                "explanation": "predict_linear() estimates future values using linear regression on past data."
+            },
+            {
+                "id": 98,
+                "question": "What is a key purpose of Grafana alert rule evaluation intervals?",
+                "options": {
+                    "A": "To control how often alerts are checked",
+                    "B": "To store logs",
+                    "C": "To delete metrics",
+                    "D": "To compress dashboards"
+                },
+                "correctAnswer": "A",
+                "explanation": "Evaluation intervals define how frequently alert rules are evaluated."
+            },
+            {
+                "id": 99,
+                "question": "What does Azure Monitor 'Trace' telemetry help with?",
+                "options": {
+                    "A": "Tracking distributed request flows across services",
+                    "B": "Storing only CPU metrics",
+                    "C": "Deleting logs",
+                    "D": "Rendering dashboards"
+                },
+                "correctAnswer": "A",
+                "explanation": "Tracing helps visualize request flows across distributed systems."
+            },
+            {
+                "id": 100,
+                "question": "What is a key advantage of combining Prometheus with Grafana?",
+                "options": {
+                    "A": "Prometheus replaces dashboards",
+                    "B": "Grafana provides visualization and Prometheus provides metrics collection",
+                    "C": "Grafana stores time series data",
+                    "D": "They remove the need for alerts"
+                },
+                "correctAnswer": "B",
+                "explanation": "Prometheus collects and stores metrics, while Grafana visualizes them effectively."
+            }
+        ]
+    }
+}
